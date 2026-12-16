@@ -1,0 +1,584 @@
+ \documentclass[12pt,a4paper]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=30mm]{geometry}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+
+% Main statements are lettered; equations are numbered by section.
+\newtheorem{theorem}{Theorem}
+\renewcommand{\thetheorem}{\Alph{theorem}}
+\newtheorem{proposition}[theorem]{Proposition}
+\numberwithin{equation}{section}
+
+\newcommand{\HH}{\mathcal H}
+\newcommand{\VV}{\mathcal V}
+\newcommand{\R}{\mathbb R}
+
+\title{A solution to Ambrose's problem}
+\date{}
+\hypersetup{pdftitle={A solution to Ambrose's problem}}
+
+\begin{document}
+\begin{abstract}
+We resolve the Ambrose problem by reducing it to a statement about
+sections of Riemannian submersions.
+\end{abstract}
+\maketitle
+\markboth{A SOLUTION TO AMBROSE'S PROBLEM}{A SOLUTION TO AMBROSE'S PROBLEM}
+
+\section{Introduction}\label{sec:introduction}
+
+\'Elie Cartan's local isometry theorem \cite{Cartan} shows that the curvature
+tensor, expressed in parallel frames along geodesics emanating from a
+point, determines the metric in a normal neighborhood of that point.
+In 1956, Warren Ambrose \cite{Ambrose} asked whether this local result holds
+globally for complete, simply connected Riemannian manifolds.
+The aim of this note is to resolve this problem affirmatively.
+
+\begin{theorem}\label{thm:ambrose}
+Let $(M,g,p)$ and $(\widetilde M,\widetilde g,\widetilde p)$ be complete,
+connected, simply connected smooth Riemannian manifolds.
+Let $L:T_pM\to T_{\widetilde p}\widetilde M$ be a linear isometry.
+For $v\in T_pM$, denote by $P_v$ and $\widetilde P_{L(v)}$ the parallel
+transports along the corresponding radial geodesics, and set
+\[
+I_v=\widetilde P_{L(v)}\circ L\circ P_v^{-1}.
+\]
+Assume that the curvature tensors agree under these identifications,
+that is,
+\begin{equation}\label{eq:curvature}
+R_{\exp_p(v)}=I_v^*\widetilde R_{\exp_{\widetilde p}(L(v))}
+\qquad(v\in T_pM).
+\end{equation}
+Then there is a unique isometry $f:M\to\widetilde M$ such that
+$f(p)=\widetilde p$ and $df_p=L$.
+\end{theorem}
+
+Ambrose proved this in the real-analytic case, as well as under the
+stronger assumption that the curvature tensors agree after parallel
+transport along all broken geodesics starting at $p$; see
+\cite{Ambrose} for the precise statement and Noel Hicks \cite{Hicks} for a
+generalization of the latter result to affine connections.
+
+The constant-curvature case goes back to Heinz Hopf \cite{Hopf} and
+Cartan \cite{Cartan}.
+After his earlier work in \cite{Hebda1982}, James Hebda established the
+two-dimensional case in \cite{Hebda1987,Hebda1994}.
+More recently, Hebda \cite{Hebda2010} and Pablo Angulo-Ardoy \cite{AnguloArdoy}
+proved the result for certain generic classes of Riemannian metrics.
+
+Anton Petrunin recently reconsidered the problem in \cite[Section~16]{Petrunin}
+and formulated it as follows.
+It is this formulation that we will prove.
+
+\begin{theorem}\label{thm:ambrose+}
+Let $(M,g,p)$ and $(\widetilde M,\widetilde g,\widetilde p)$ be complete,
+connected, simply connected smooth Riemannian manifolds.
+Let $L:T_pM\to T_{\widetilde p}\widetilde M$ be a linear isometry.
+Assume
+\begin{equation}\label{eq:pullback}
+(\exp_p)^*g=(\exp_{\widetilde p}\circ L)^*\widetilde g
+\qquad\text{on }T_pM.
+\end{equation}
+Then there is a unique isometry $f:M\to\widetilde M$ such that
+$f(p)=\widetilde p$ and $df_p=L$.
+\end{theorem}
+
+The equivalence of Theorems~\ref{thm:ambrose} and~\ref{thm:ambrose+} is
+well known to specialists. In fact, the implication from
+Theorem~\ref{thm:ambrose+} to Theorem~\ref{thm:ambrose}, which is all we
+need here, follows from \cite[Theorem~1.2]{AnguloArdoy}.
+
+The hypothesis of Theorem~\ref{thm:ambrose+} gives local isometries between
+open subsets of $M$ and $\widetilde M$.
+The main difficulty is to glue these local isometries across the
+singularities of the exponential map, whose structure can be very complicated.
+We consider all these local isometries simultaneously,
+via their first jets, as local sections of the bundle of infinitesimal
+isometries between $M$ and $\widetilde M$.
+Equipping this bundle with the natural rolling connection, used, for
+instance, by Mauricio Godoy Molina, Erlend Grong, Irina Markina and
+F\'atima Silva Leite \cite{GodoyGrongMarkinaSilvaLeite}, reduces the problem to
+the following statement about Riemannian submersions.
+
+\begin{proposition}\label{prop:continuation}
+Let $\pi:Q\to M$ be a Riemannian submersion between complete Riemannian
+manifolds, with $M$ connected.
+Let $A$ be Barrett O'Neill's tensor measuring the nonintegrability of the
+horizontal distribution.
+Fix $q_0\in Q$, and let $H\subset T_{q_0}Q$ be the horizontal space.
+Assume that $A$ vanishes at $\exp^Q_{q_0}(h)$ for every $h\in H$.
+Then
+\[
+\Sigma=\exp^Q_{q_0}(H)
+\]
+is a complete, injectively immersed horizontal submanifold of $Q$,
+and $\pi|_\Sigma:\Sigma\to M$ is a locally isometric covering map.
+\end{proposition}
+
+In particular, $\Sigma$ is totally geodesic.
+If $M$ is simply connected, then $\pi|_\Sigma$ is an isometry and its
+inverse is a global horizontal section; in this case $\Sigma$ is
+embedded.
+
+If $A$ vanishes globally on $Q$, it is well known that every point is
+contained in a complete horizontal leaf (a section if $M$ is simply
+connected); see Marcos Alexandrino \cite{Alexandrino} for a generalization
+of this statement to singular Riemannian foliations.
+
+The reduction of the Ambrose problem to an integrability problem is
+essentially due to Robert Hermann \cite{Hermann}; see also Paolo Piccione
+and Daniel Tausk \cite{PiccioneTausk} for a formulation in terms of horizontal
+distributions. The main contribution of the present note is
+Proposition~\ref{prop:continuation}.
+
+
+\section{Reduction to a horizontal section of a submersion}
+\label{sec:reduction}
+
+
+Let $\pi:Q\to M$ be a Riemannian submersion, with horizontal and vertical
+distributions $\HH$ and $\VV$.
+Write $A$ and $T$ for O'Neill's tensors \cite{ONeill}.
+We use the conventions
+\[
+A_XY=\tfrac12[X,Y]^{\VV},\qquad
+T_VX=(\nabla_VX)^{\VV}
+\]
+for horizontal vector fields $X,Y$ and a vertical vector field $V$.
+We denote the norm of the horizontal--horizontal part of $A$ by
+\[
+a(q)=\|A_q|_{\HH_q\times\HH_q}\|.
+\]
+Its vanishing is equivalent to the vanishing of the entire $A$-tensor.
+A horizontal section is a smooth section of $\pi$ with horizontal
+differential.
+Such a section is an isometric immersion and is totally geodesic,
+since $A_XX=0$ for horizontal $X$.
+
+In the setting of Proposition~\ref{prop:continuation}, put $p=\pi(q_0)$.
+For $v\in T_pM$, write $v^H$ for its horizontal lift at $q_0$ and set
+\[
+F(v)=\exp^Q_{q_0}(v^H),\qquad \pi\circ F=\exp_p.
+\]
+The hypothesis of the proposition becomes
+\begin{equation}\label{eq:radial-curvature}
+a(F(v))=0\qquad(v\in T_pM).
+\end{equation}
+By O'Neill's formula, this is equivalent to preservation of all horizontal
+sectional curvatures along the horizontal geodesics issuing from $q_0$.
+
+
+\begin{proof}[Proof of Theorem~\ref{thm:ambrose+} from Proposition~\ref{prop:continuation}]
+Let $Q$ be the manifold of triples $(z,\widetilde z,I)$, where
+$I:T_zM\to T_{\widetilde z}\widetilde M$ is a linear isometry, with
+projection $\pi(z,\widetilde z,I)=z$.
+The connection induced by the two Levi-Civita connections on the bundle
+of linear maps preserves isometries and hence defines a connection on
+$Q$ over $M\times\widetilde M$.
+At $(z,\widetilde z,I)$, let $\HH$ be the horizontal lift, with respect
+to this connection, of the subspace
+\[
+\{(v,I(v)):v\in T_zM\}.
+\]
+This is a smooth distribution complementary to $\ker d\pi$.
+Its horizontal curves satisfy
+\[
+\dot{\widetilde z}=I(\dot z),\qquad \nabla_t I=0.
+\]
+This distribution is known as the rolling distribution; see
+\cite{GodoyGrongMarkinaSilvaLeite}.
+
+We equip $Q$ with a complete metric making $\pi$ a Riemannian submersion
+with horizontal distribution $\HH$.
+The connection identifies a tangent vector $\xi$ at $(z,\widetilde z,I)$
+with $(v,\widetilde v,B)$, where $B$ is the covariant derivative of $I$
+in the direction $\xi$.
+Define
+\begin{equation}\label{eq:rolling-metric}
+|\xi|_Q^2=|v|_g^2+|\widetilde v-I(v)|_{\widetilde g}^2
+             +\|B\|_{\mathrm{HS}}^2.
+\end{equation}
+Here $\|\cdot\|_{\mathrm{HS}}$ denotes the Hilbert--Schmidt norm.
+Then $\HH$ is orthogonal to $\ker d\pi$, and $d\pi$ is an isometry on
+$\HH$.
+Moreover, the speeds of both base components are bounded by a fixed
+multiple of $|\xi|_Q$.
+Thus every metric ball in $Q$ lies over a compact subset of
+$M\times\widetilde M$.
+The fibers of the bundle over this product are compact, being copies of
+the orthogonal group, so closed metric balls in $Q$ are compact.
+Hence the metric is complete.
+
+Horizontal lifts of base geodesics are geodesics.
+Their second components are geodesics in $\widetilde M$, and their third
+components are obtained by parallel transport on both sides.
+A local horizontal section is precisely the first jet of a local isometry.
+Put $q_0=(p,\widetilde p,L)$.
+For every $v\in T_pM$, we have
+\[
+F(v)=(\exp_p(v),\exp_{\widetilde p}(L(v)),I_v).
+\]
+By \eqref{eq:pullback}, at every regular point $v$ of $\exp_p$, the map
+\[
+f_v=(\exp_{\widetilde p}\circ L)\circ(\exp_p|_U)^{-1}
+\]
+is a local isometry, where $U$ is a sufficiently small neighborhood of
+$v$. Its differential at $\exp_p(v)$ is $I_v$: along each radial geodesic
+these differentials are parallel on the intervals of regular times and
+agree across each conjugate time $b$, since their limits agree on the
+values $J(b)$ and derivatives $J'(b)$ of the angular Jacobi fields and
+on the radial velocity. Indeed, by the Wronskian identity and uniqueness
+for Jacobi fields, the derivatives $J'(b)$ with $J(b)=0$ span the
+orthogonal complement of the values $J(b)$ in the normal space.
+Thus $F(v)$ lies on the horizontal section given by the first jet of
+$f_v$, and $a(F(v))=0$ at every regular vector.
+Regular vectors are dense, so \eqref{eq:radial-curvature} holds
+everywhere by continuity.
+Proposition~\ref{prop:continuation} gives a complete horizontal leaf $\Sigma$
+through $q_0$ such that $\pi|_\Sigma$ is a locally isometric covering.
+Since $M$ is simply connected, this covering is an isometry, and its
+inverse gives a global horizontal section.
+We obtain a local isometry $f:M\to\widetilde M$ with $f(p)=\widetilde p$
+and $df_p=L$.
+By completeness, $f$ is a covering of $\widetilde M$, and hence an
+isometry because $\widetilde M$ is simply connected.
+The values of $f$ along geodesics from $p$ give uniqueness.
+This proves Theorem~\ref{thm:ambrose+}, and hence
+Theorem~\ref{thm:ambrose} by the implication recalled in the introduction.
+\end{proof}
+
+\section{A first obstruction to continuation}\label{sec:obstruction}
+
+We now prove Proposition~\ref{prop:continuation}.
+We use the notation introduced in Section~\ref{sec:reduction}.
+First we construct the maximal horizontal leaf through $q_0$.
+If it is incomplete, a first missing point determines a candidate local
+section by radial lifting.
+We prove that this section is horizontal by estimating O'Neill's tensor
+on suitable sublevel sets.
+
+\subsection{Horizontal variations}
+We recall a variation formula for horizontal curves. Let $\Gamma(t,u)$ be a smooth
+variation by horizontal curves, with tangent vector $Y=\partial_t\Gamma$ and variational
+field $J=\partial_u\Gamma$. Along the central curve, put
+$\nabla_Y^{\VV}J^{\VV}=(\nabla_Y J^{\VV})^{\VV}$. Since $\nabla_Y J=\nabla_JY$,
+O'Neill's formulas give
+\begin{equation}\label{eq:variation}
+  \nabla_Y^{\VV}J^{\VV}
+  =T_{J^{\VV}}Y-2A_YJ^{\HH}.
+\end{equation}
+Indeed, the vertical part of $\nabla_Y J^{\HH}$ is $A_YJ^{\HH}$, and that of $\nabla_JY$
+is $A_{J^{\HH}}Y+T_{J^{\VV}}Y$. The formula follows from the skew-symmetry of $A$ on
+horizontal pairs. In particular, if $J^{\VV}(t_0)=0$, then, on segments of bounded
+length in a fixed compact set, for $t\ge t_0$,
+\begin{equation}\label{eq:vertical-estimate}
+  |J^{\VV}(t)|\le C\int_{t_0}^t a(\Gamma(\tau,0))\,|Y(\tau)|\,|J^{\HH}(\tau)|\,d\tau.
+\end{equation}
+This follows from Gronwall's inequality using a bound on $T$.
+
+Apply \eqref{eq:variation} to variations of the radial horizontal geodesics from $q_0$.
+The initial vertical component of the variational field and the
+inhomogeneous term vanish by
+\eqref{eq:radial-curvature}, so $F$ has horizontal differential. Inverting $\exp_p$ near
+$0$ gives a local horizontal section through $q_0$.
+
+\subsection{The maximal horizontal leaf}
+Let $X$ be the connected component containing this germ in the space of germs
+of local horizontal sections.
+Write $o$ for the initial germ, $P:X\to M$ for the base projection, and
+$j:X\to Q$ for evaluation.
+Each horizontal section over an open set gives a chart by taking its
+germs.
+Uniqueness of horizontal lifting implies that a germ is determined by
+its value, so $j$ is injective.
+Since $j$ is continuous and $Q$ is Hausdorff, $X$ is Hausdorff.
+Give $X$ the metric $P^*g$.
+Then $P$ is a local isometry and $j$ is a horizontal isometric immersion,
+hence totally geodesic.
+
+To check second countability, note that every point of $X$ can be reached
+from $o$ by a broken geodesic with finitely many segments.
+For each number of segments, parametrize such curves by their initial
+vectors, identified with vectors in $T_oX$ by parallel transport along
+the preceding segments.
+The domain of the endpoint map is open in a finite-dimensional vector
+space.
+On the open subset where the last exponential is regular, this map is
+a submersion, so its image is open and second countable.
+These images cover $X$, since a zero segment can be appended to any
+broken geodesic.
+There are only countably many possible numbers of segments, which proves
+second countability.
+
+If $X$ is complete, then $P$ is a locally isometric covering of $M$.
+By Hopf--Rinow and uniqueness of horizontal geodesics,
+\[
+j(X)=\exp^Q_{q_0}(\HH_{q_0})=\Sigma.
+\]
+Thus $j$ equips $\Sigma$ with the required complete, injectively immersed
+horizontal manifold structure, and $\pi|_\Sigma$ corresponds to $P$.
+If $M$ is simply connected, $P$ is an isometry and $j\circ P^{-1}$ is a
+global horizontal section, so $\Sigma$ is embedded.
+It remains to rule out incompleteness of $X$.
+Suppose that $X$ is incomplete and put
+\[
+  R=\sup\{r>0:\exp_o^X\text{ is defined on }B_r(0)\subset T_oX\}.
+\]
+By Hopf--Rinow, $0<R<\infty$. Each closed ball about $o$ of radius $r<R$ is compact.
+Indeed, the minimizing-geodesic part of Hopf--Rinow up to radius $r$ identifies this ball
+with the image of the closed tangent ball.\footnote{Equivalently, if $d(o,w)=l\le r$,
+start with a short minimizing segment from $o$ towards $w$ obtained by minimizing
+distance to $w$ on a small normal sphere. Extend its geodesic to time $l$. The identity
+$d(\gamma(t),w)=l-t$ persists by the same small-sphere argument at the last time of
+equality, since a minimizing broken geodesic cannot have a corner.}
+
+Identify $T_oX$ with $T_pM$ and put $S=S_pM$. For $\theta\in S$ and $0\le t<R$ write
+$\gamma_\theta(t)=\exp_o^X(t\theta)$. Then
+\begin{equation}\label{eq:radial-identities}
+  j(\gamma_\theta(t))=F(t\theta),\qquad P(\gamma_\theta(t))=c_\theta(t):=\exp_p(t\theta).
+\end{equation}
+By openness of the domain of $\exp_o^X$ and compactness of $S$, some $\gamma_{\theta_0}$
+fails to extend to $R$. Define
+\[
+  b=F(R\theta_0),\qquad x=\pi(b),\qquad K=\{\theta\in S:F(R\theta)=b\}.
+\]
+There is no horizontal section through $b$. Such a section, restricted to the final part
+of $c_{\theta_0}$, would agree with the radial lift by uniqueness of horizontal lifting
+with prescribed endpoint at time $R$. Its germs would extend $\gamma_{\theta_0}$ through
+$R$. For the same reason every $\gamma_\theta$ with $\theta\in K$ fails to extend. Each
+is minimizing on $[0,R)$. A strict shortcut at any earlier time would keep the remaining
+curve in a compact ball of radius less than $R$, giving an extension.
+
+\section{The radial section at the missing point}\label{sec:radial}
+
+Fix $s>0$ small compared with $R$ and the convexity and injectivity radii near $x$. Put
+$r_0=R-s$ and
+\[
+  y_\theta=c_\theta(r_0),\qquad h_\theta(z)=d(y_\theta,z).
+\]
+For $\theta$ near $K$ and $z$ near $x$, the short segment from $y_\theta$ to $z$ is
+unique and depends smoothly on both variables. The map $\theta\mapsto y_\theta$ is an
+immersion near $K$. Indeed, for $\theta\in K$, the geodesic $\gamma_\theta$ in $X$
+is minimizing beyond $r_0$, and $P$ is a local isometry. By Gauss' lemma the normal line to
+this immersion is spanned by $\dot c_\theta(r_0)$. Thus the first variation formula
+gives
+\begin{equation}\label{crit}
+  d_\theta h_\theta(z)=0\quad\Longrightarrow\quad z=c_\theta(r_0+h_\theta(z)).
+\end{equation}
+The sign of the normal follows by continuity from $K\times\{x\}$.
+
+Let $\sigma$ be the section obtained by horizontally lifting the short geodesics from $x$
+starting at $b$, defined on $B_{3s}(x)$ after decreasing $s$.
+For each $\eta\in K$, $\sigma$ is horizontal on $B_s(y_\eta)$.
+Indeed, starting at $\exp_o^X(r_0\eta)$ we may lift all segments
+of length less than $s$ to $X$ by compactness of smaller closed balls about $o$. Their
+endpoints give a local inverse
+of $P$ on the ball, hence a horizontal section in $Q$. Its smooth extension along the
+radii from $y_\eta$ takes the value $b$ at $x$ by \eqref{eq:radial-identities}.
+Convexity and uniqueness of horizontal lifting along
+segments from $x$ give the assertion. In particular, for $\theta$
+sufficiently close to $\eta$,
+\begin{equation}\label{center}
+y_\theta\in B_s(y_\eta),\qquad F(r_0\theta)=\sigma(y_\theta).
+\end{equation}
+For the equality, vary $\theta$ from $\eta$ in a small connected
+neighborhood and use horizontality of $dF$ and of $\sigma$ there.
+
+Consequently, $h_\theta(x)\ge s$ for $\theta$ close to $K$. Otherwise
+the lift from $y_\theta$ to $x$ would reach $b$ by \eqref{center}
+and convexity, with total length less than $R$. The lift in $X$ would therefore exist up
+to its endpoint, giving a horizontal section through $b$. If equality holds, then $\theta$ is a local minimizer of the function
+$\theta\mapsto h_\theta(x)$, so \eqref{crit} and the same lifting argument give
+$\theta\in K$. Choose an open neighborhood $V$ of $K$ with closure
+in this range. On a sufficiently small ball $W$ about $x$ define
+\[
+m(z)=\min_{\theta\in\overline V} h_\theta(z),\qquad
+I(z)=\{\theta\in\overline V:h_\theta(z)=m(z)\}.
+\]
+The strict gap $h_\theta(x)>s$ on $\partial V$, if nonempty, ensures that all minimizers are
+interior and approach $K$ uniformly as $z\to x$. By \eqref{crit} and \eqref{eq:radial-curvature},
+each minimizer gives a radial lift
+\begin{equation}\label{lifts}
+q_\theta(z)=F((r_0+m(z))\theta),\quad
+\pi(q_\theta(z))=z,\quad A_{q_\theta(z)}=0
+\qquad(\theta\in I(z)).
+\end{equation}
+The minimum $m$ is $1$-Lipschitz. Along the segment traced backwards
+from $z$ towards $y_\theta$ for $\theta\in I(z)$, it decreases at unit speed as long as
+we stay in $W$. Indeed, $h_\theta$ decreases at unit speed, while the $1$-Lipschitz
+property prevents $m$ from decreasing faster; since $m\le h_\theta$,
+equality persists. The same $\theta$ remains a minimizer.
+
+\subsection{A common family of sublevel sets}
+Put $\rho(z)=d(x,z)$ and
+\[
+\lambda(z)=m(z)-s+\tfrac12\rho(z).
+\]
+After shrinking $W$, we have the following two facts.
+\begin{enumerate}
+\item If $m(z)<s-\rho(z)/8$, then $\sigma$ is horizontal near $z$
+and all $q_\theta(z)$ equal $\sigma(z)$. Indeed, for each minimizer
+choose $\eta\in K$ close to $\theta$. We can arrange
+$|\nabla h_\eta-\nabla h_\theta|<1/16$ throughout $W$ and
+\eqref{center}, uniformly by compactness. As $h_\eta(x)\le h_\theta(x)$,
+we have $h_\eta(z)<s$. Both $y_\theta$ and $z$ belong to $B_s(y_\eta)$, so
+\eqref{center} and uniqueness of horizontal lifting along the segment from $y_\theta$ to
+$z$ give the assertion.
+\item If $m(z)\ge s-\rho(z)/8$ and $z\ne x$, then $\lambda(z)\ge3\rho(z)/8$.
+Along the entire radius from $x$ to $z$, $\lambda$ increases at speed at
+least $1/4$. In fact, $h_\eta(z)\ge s-\rho(z)/8$ for every $\eta\in K$.
+Since $h_\eta(x)=s$, uniform Hessian bounds give radial derivatives
+at least $-1/8-O(\rho(z))$ along the radius. Shrinking $V$ and $W$ gives
+a lower bound $-1/4$ for every $h_\theta$, $\theta\in\overline V$.
+Taking the minimum preserves the asserted one-sided bound.
+\end{enumerate}
+At $x$, $\sigma(x)=b$, $d\sigma_x$ is horizontal, and $a(b)=0$ by
+\eqref{eq:radial-curvature}. In particular,
+if $\lambda\le0$, all the lifts in \eqref{lifts} agree with $\sigma$.
+Starting at a point $z$ with $\lambda(z)>0$ and following any minimizing
+segment backwards decreases $\lambda$ at a speed of at least $1/2$.
+The segment reaches $\lambda=0$ within
+$2\lambda(z)\le3\rho(z)$, provided $z$ is sufficiently close to $x$.
+
+\section{The extension estimate}\label{sec:estimate}
+
+Fix a small closed ball $\overline B_d(x)\subset W$. For $0<\varepsilon\ll d$ put
+\[
+D_\varepsilon=\{z\in\overline B_d(x):\lambda(z)\le\varepsilon\},
+\qquad B_\varepsilon=\max_{z\in D_\varepsilon}a(\sigma(z)).
+\]
+All constants below are independent of $\varepsilon$. We claim that
+\begin{equation}\label{eq:vertical-differential}
+\|(d\sigma_w)^{\VV}\|\le C\rho(w)B_\varepsilon
+\qquad(w\in D_\varepsilon).
+\end{equation}
+Indeed, by the two observations above, either $\sigma$ is horizontal near $w$, or the
+entire radius from $x$ to $w$ lies in $D_\varepsilon$. In the latter case vary the
+endpoint $w$ with unit speed and apply \eqref{eq:vertical-estimate} to the lifted radii
+parametrized on $[0,1]$. The initial variational field vanishes, the central radius has
+speed $\rho(w)$, and the horizontal part of the variational field is uniformly bounded
+by smooth dependence of the base segments on their endpoints. This proves
+\eqref{eq:vertical-differential}.
+
+Suppose $B_\varepsilon>0$ and choose a maximizing point $z$. Since $a(\sigma(x))=0$ and
+$A$ vanishes along every horizontal section, we have $z\ne x$ and $m(z)\ge s-\rho(z)/8$.
+Hence
+\[
+0<3\rho(z)/8\le\lambda(z)\le\varepsilon .
+\]
+Choose $\theta\in I(z)$ and follow the segment towards $y_\theta$ to the first point $w$
+with $\lambda(w)=0$. This path has length at most $3\rho(z)$ and stays in
+$D_\varepsilon$, since $\lambda$ decreases and the distance to $x$ is at most
+$4\rho(z)<d$.
+
+On the return segment from $w$ to $z$, compare $\sigma$ with the horizontal lift from
+$\sigma(w)=q_\theta(w)$. The same $\theta$ remains a minimizer along the segment, so this lift
+ends at $q_\theta(z)$. By \eqref{eq:vertical-differential},
+\[
+d_Q(\sigma(z),q_\theta(z))\le C\rho(z)^2 B_\varepsilon .
+\]
+Indeed, transport the values of $\sigma$ horizontally along the remaining part of the
+segment to the fiber at $z$. The derivative of the resulting curve is the image of the
+vertical part of the velocity under the differential of this transport. These
+differentials are uniformly bounded by smooth dependence of the short horizontal lifts
+near $b$.
+
+By \eqref{lifts} and the local Lipschitz continuity of $a$, we conclude
+\[
+B_\varepsilon=a(\sigma(z))\le C\rho(z)^2 B_\varepsilon
+\le C'\varepsilon^2 B_\varepsilon .
+\]
+This is impossible for sufficiently small $\varepsilon$. Thus $B_\varepsilon=0$, and
+\eqref{eq:vertical-differential} shows that $\sigma$ is horizontal on a neighborhood of
+$x$, since $\lambda(x)=0$. This contradicts the choice of $b$.
+Therefore $X$ is complete, and the argument in
+Section~\ref{sec:obstruction} proves Proposition~\ref{prop:continuation}.
+\hfill\qedsymbol
+
+
+\begin{thebibliography}{GGMS12}
+
+\bibitem[Ale06]{Alexandrino}
+M. M. Alexandrino, \emph{Proofs of conjectures about singular Riemannian foliations},
+Geom. Dedicata \textbf{119} (2006), 219--234.
+\href{https://doi.org/10.1007/s10711-006-9073-0}{\nolinkurl{doi:10.1007/s10711-006-9073-0}}.
+
+\bibitem[Amb56]{Ambrose}
+W. Ambrose, \emph{Parallel translation of Riemannian curvature}, Ann. of Math. (2)
+\textbf{64} (1956), 337--363.
+\href{https://doi.org/10.2307/1969978}{\nolinkurl{doi:10.2307/1969978}}.
+
+\bibitem[AA18]{AnguloArdoy}
+P. Angulo-Ardoy, \emph{Linking curves, sutured manifolds and the Ambrose conjecture for
+generic 3-manifolds}, Discrete Contin. Dyn. Syst. \textbf{38} (2018), 1--41.
+\href{https://doi.org/10.3934/dcds.2018001}{\nolinkurl{doi:10.3934/dcds.2018001}}.
+
+\bibitem[Car28]{Cartan}
+\'E. Cartan, \emph{Le\c{c}ons sur la g\'eom\'etrie des espaces de Riemann},
+Gauthier-Villars, Paris, 1928.
+
+\bibitem[GGMS12]{GodoyGrongMarkinaSilvaLeite}
+M. Godoy Molina, E. Grong, I. Markina and F. Silva Leite, \emph{An intrinsic formulation
+of the problem on rolling manifolds}, J. Dyn. Control Syst. \textbf{18} (2012),
+181--214.
+\href{https://doi.org/10.1007/s10883-012-9139-2}{\nolinkurl{doi:10.1007/s10883-012-9139-2}}.
+
+\bibitem[Heb82]{Hebda1982}
+J. J. Hebda, \emph{Conjugate and cut loci and the Cartan-Ambrose-Hicks theorem}, Indiana
+Univ. Math. J. \textbf{31} (1982), 17--26.
+\href{https://doi.org/10.1512/iumj.1982.31.31003}{\nolinkurl{doi:10.1512/iumj.1982.31.31003}}.
+
+\bibitem[Heb87]{Hebda1987}
+J. J. Hebda, \emph{Parallel translation of curvature along geodesics}, Trans. Amer.
+Math. Soc. \textbf{299} (1987), 559--572.
+\href{https://doi.org/10.1090/S0002-9947-1987-0869221-6}{\nolinkurl{doi:10.1090/S0002-9947-1987-0869221-6}}.
+
+\bibitem[Heb94]{Hebda1994}
+J. J. Hebda, \emph{Metric structure of cut loci in surfaces and Ambrose's problem}, J.
+Differential Geom. \textbf{40} (1994), 621--642.
+\href{https://doi.org/10.4310/jdg/1214455780}{\nolinkurl{doi:10.4310/jdg/1214455780}}.
+
+\bibitem[Heb10]{Hebda2010}
+J. J. Hebda, \emph{Heterogeneous Riemannian manifolds}, Int. J. Math. Math. Sci.
+\textbf{2010} (2010), Article ID 187232, 7 pp.
+\href{https://doi.org/10.1155/2010/187232}{\nolinkurl{doi:10.1155/2010/187232}}.
+
+\bibitem[Her60]{Hermann}
+R. Hermann, \emph{Existence in the large of totally geodesic submanifolds of Riemannian
+spaces}, Bull. Amer. Math. Soc. \textbf{66} (1960), 59--61.
+\href{https://doi.org/10.1090/S0002-9904-1960-10391-6}{\nolinkurl{doi:10.1090/S0002-9904-1960-10391-6}}.
+
+\bibitem[Hic59]{Hicks}
+N. J. Hicks, \emph{A theorem on affine connexions}, Illinois J. Math. \textbf{3} (1959),
+242--254.
+\href{https://doi.org/10.1215/ijm/1255455125}{\nolinkurl{doi:10.1215/ijm/1255455125}}.
+
+\bibitem[Hop26]{Hopf}
+H. Hopf, \emph{Zum Clifford-Kleinschen Raumproblem}, Math. Ann. \textbf{95} (1926),
+313--339.
+
+\bibitem[ON66]{ONeill}
+B. O'Neill, \emph{The fundamental equations of a submersion}, Michigan Math. J.
+\textbf{13} (1966), 459--469.
+\href{https://doi.org/10.1307/mmj/1028999604}{\nolinkurl{doi:10.1307/mmj/1028999604}}.
+
+\bibitem[Pet26]{Petrunin}
+A. Petrunin, \emph{A gallery of open problems in geometry that keep me puzzled and
+amused}, Arnold Math. J. \textbf{12} (2026), 102--121.
+\href{https://doi.org/10.56994/ARMJ.012.003.004}{\nolinkurl{doi:10.56994/ARMJ.012.003.004}}.
+
+\bibitem[PT05]{PiccioneTausk}
+P. Piccione and D. V. Tausk, \emph{The single-leaf Frobenius Theorem with Applications},
+Resenhas Inst. Mat. Estat. Univ. S\~ao Paulo \textbf{6} (2005), 337--381.
+\href{https://doi.org/10.11606/resimeusp.v6i4.75424}{\nolinkurl{doi:10.11606/resimeusp.v6i4.75424}}.
+
+\end{thebibliography}
+
+\end{document}
