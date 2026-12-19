@@ -1,0 +1,73 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage{hyperref}
+\usepackage{paper-en}
+
+\def\thetitle{Ambrose problem}
+\def\theauthors{}
+
+\hypersetup{colorlinks=true,
+citecolor=black,
+linkcolor=black,
+anchorcolor=black,
+filecolor=black,
+menucolor=black,
+urlcolor=black,
+pdftitle={\thetitle},
+pdfauthor={\theauthors}}
+
+\begin{document}
+
+
+\title{\thetitle}
+\author{\theauthors}
+\date{}
+\maketitle
+
+\begin{abstract}
+
+\end{abstract}
+
+\section{Introduction}
+
+\begin{thm}{Theorem}\label{thm:ambrose+}
+Let $(M,g)$ and $(\tilde M,\tilde g)$ be complete simply connected smooth Riemannian $n$-manifolds, and let $\iota\colon \T_pM\to\T_{\tilde p}\tilde M$ be a linear isometry between tangent tangent spaces at $p\in M$ and $\tilde p\in\tilde M$ such that the pulled back metrics $g$ and $\tilde g$ along
+$\exp_p$ and $\exp_{\tilde p}\circ \iota$ coinside;
+that is,
+\[\exp_p^*g=(\exp_{\tilde p}\circ \iota)^*\tilde g.\]
+Then $\exp_p\mathsc v\mapsto (\exp_{\tilde p}\circ \iota)\mathsc v$ defines an isometry $(M,g)\to(\tilde M,\tilde g)$.
+
+\end{thm}
+
+
+\section{Rolling space}\label{sec:rolling-space}
+
+Given two Riemannia $n$-manifolds $(M,g)$ and $(\tilde M,\tilde g)$, consider their \emph{rolling manifold}, say $Q$, of all triples
+$(p,\tilde p, \iota)$, where $p\in M$, $\tilde p\in \tilde M$ and $\iota$ is a linear isometry $\T_p\to \T_{\tilde p}$.%
+\footnote{If one manifold is a sphere and the other is the plane, then the rolling manifld is exactly manifolds of positions of a ball on the plane.}
+
+Chose a point $(p,\tilde p, \iota)\in Q$.
+Let $\gamma(t)=\exp_p(t\cdot\mathsc v)$ be a geodesic in $(M,g)$ and $\tilde\gamma(t)=\exp_{\tilde p}(t\cdot\iota(\mathsc v))$ be the corresponding geodesic in $(\tilde M,\tilde g)$.
+Denote by $\tau_t$ and $\tilde \tau_t$ the parallel translations along $\gamma$ and $\tilde\gamma$ from $0$ to $t$.
+The curve in $Q$ defined by $t\mapsto (\gamma(t),\tilde\gamma(t),\tilde \tau_t\circ \iota\circ\tau_t^{-1})$ will be called a \emph{rolling} along $\gamma$.
+Applying this definition sequentially for a concatenation of geodesics in $M$, we get a rolling along a polygonal geodesic in $M$;
+furthermore, by continuity, rolling can be extended to piecewise smooth curves in $M$.
+
+The rolling manifold $Q$ comes natural submersion $\pi\colon Q\to M$, so $Q$ is a bundles over $M$ with the orthonormal frame bundle $\F\tilde M$ over $\tilde M$ as fiber.
+Let us equip this bundle with the \emph{rolling connection} by declaring that all rollings are horizontal.
+There is a unique choice of metric $h$ on $Q$ that such that each fiber is naturally isometric to $\F\tilde M$, the submersion $(Q,h)\to (M,g)$ is Riemannian and has the rolling connection.
+
+The rolling connection defines curvature transformation, let us denote it by $\mathcal{R}$.
+It takes two tangent vectors, say $\mathsc{x}$ and $\mathsc{y}$ at one point  $p\in M$ and returns infinitesimal move of points in $\tilde M$;
+So $\mathcal{R}(\mathsc{x},\mathsc{y})$ can be encoded by a pair of vector field and a field of element of $\mathfrak{so}(\T M)$;
+the vector field tells where point goes after rolling around infinitesimal parallelogram spanned by $\mathsc{x}$ and $\mathsc{y}$ at $p$ and the $\mathfrak{so}(\T M)$-field tels how it is rotated.
+Note that $s\cdot\mathcal{R}(\mathsc{x},\mathsc{y})\tilde q$ is the first approximation for the change of a frame at $\tilde q$ after rolling around an parallelogram spanned by $\mathsc{x}$ and $\mathsc{y}$ of area $s$.
+Thus we have the following.
+
+\begin{thm}{Observation}
+Suppose $w\colon [0,1]\times[0,1]\to M$ be a smooth map such that
+$\mathcal{R}(\partial_1w,\partial_2w)\tilde q=0$
+for some $\tilde q\in \tilde M$.
+Then rolling around the $w$-image of boundary of the square $[0,1]\times[0,1]$ returns $\tilde q$ and its frame to the original position.
+\end{thm}
+
+\end{document}
