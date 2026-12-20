@@ -40,24 +40,24 @@ Then $\exp_p\mathsc v\mapsto (\exp_{\tilde p}\circ \iota)\mathsc v$ defines an i
 
 \end{thm}
 
-\section{Rolling space}\label{sec:rolling-space}
+\section{Rolling manifold}\label{sec:rolling-space}
 
-Given two oriented Riemannian $n$-manifolds $M$ and $\tilde M$, consider their \emph{rolling manifold}, say $Q$, of all triples
+Given two complete oriented Riemannian $n$-manifolds $M$ and $\tilde M$, consider their \emph{rolling manifold}, say $Q$, of all triples
 $(p,\tilde p, \iota)$, where $p\in M$, $\tilde p\in \tilde M$ and $\iota$ is an orientation-preserving  linear isometry $\T_p\to \T_{\tilde p}$.
-(If one manifold is a sphere and the other is the plane, then the rolling manifold is exactly manifolds of positions of a ball on the plane.)
+(If one manifold is a sphere and the other is the plane, then the rolling manifold is exactly the space of positions of a ball on the plane.)
 
 Choose a point $q=(p,\tilde p, \iota)\in Q$.
 Let $\gamma(t)=\exp_p(t\cdot\mathsc v)$ be a geodesic in $(M,g)$ and $\tilde\gamma(t)=\exp_{\tilde p}(t\cdot\iota(\mathsc v))$ be the corresponding geodesic in $(\tilde M,\tilde g)$.
 Denote by $\tau_t$ and $\tilde \tau_t$ the parallel translations along $\gamma$ and $\tilde\gamma$ from $0$ to $t$.
 The curve in $Q$ defined by $t\mapsto (\gamma(t),\tilde\gamma(t),\tilde \tau_t\circ \iota\circ\tau_t^{-1})$ will be called a \emph{rolling} along $\gamma$.
-Applying this definition sequentially for a concatenation of geodesics in $M$, we get a rolling along a polygonal geodesic in $M$;
+Applying this definition sequentially for a concatenation of geodesics in $M$, we get a rolling along a broken geodesic in $M$;
 furthermore, rolling can be naturally extended to piecewise smooth curves in $M$.
 
-The rolling manifold $Q$ comes natural submersion $\pi\colon Q\to M$, so $Q$ is a bundles over $M$ with the oriented orthonormal frame bundle $\F\tilde M$ over $\tilde M$ as fiber.
+The rolling manifold $Q$ comes with a natural projection $\pi\colon Q\to M$, so $Q$ bundles over $M$ with the oriented orthonormal frame bundle $\F\tilde M$ over $\tilde M$ as fiber.
 Let us equip this bundle with an Ehresmann connection by declaring that all rollings are horizontal.
-Note that the theorem follows from the the next proposition; it remains to prove it.
+The theorem will follows from the the next proposition.
 
-\begin{thm}{Proposition}\label{prop:horizontal-section}
+\begin{thm}{Key proposition}\label{prop:horizontal-section}
 Let $\pi\colon Q\to M$ be a smooth fiber bundle
 with an Ehresmann connection over a complete simply connected
 Riemannian manifold $M$.
@@ -70,5 +70,88 @@ Then there is a unique horizontal section
 $\sigma\colon M\to Q$ such that $\sigma(p)=q$.
 \end{thm}
 
+\parit{Proof of \ref{thm:ambrose+} modulo \ref{prop:horizontal-section}.}
+Choose the orientations so that $\iota$ preserves orientation.
+Note that local horizontal sections are precisely the maps
+\[x\mapsto(x,f(x),d_xf)\]
+for orientation-preserving local isometries $f$.
+
+Roll from $(p,\tilde p,\iota)$ along a geodesic $\gamma$ starting at $p$;
+denote by $\tilde\gamma$ the corresponding geodesic in $\tilde M$.
+Let $t$ be a nonconjugate time of $\gamma$;
+that is, all vectors $\mathsc j(t)$ span the whole $\T_{\gamma(t)}$;
+here $\mathsc j$ denote a Jacobi field along $\gamma$ with $\mathsc j(0)=0$.
+The metric identity in \ref{thm:ambrose+} gives a local isometry $f_t$ that maps $\tilde \gamma(t)$ to $\gamma(t)$.
+The differentials $f_t$ are parallel along $\gamma$;
+thus we can extend those to all $t$.
+
+At each nonconjugate time the rolling lies on a local horizontal section.
+Hence the curvature vanishes along the entire rolling by continuity.
+By \ref{prop:horizontal-section} we get a local isometry $M\to\tilde M$ with the prescribed initial data.
+It is a covering by completeness and hence an isometry.
+\qeds
+
+\section{The first missing point}\label{sec:missing-point}
+
+We start the proof of \ref{prop:horizontal-section}.
+Given $\mathsc v\in\T_pM$, lift the geodesic $t\mapsto\exp_p(t\cdot\mathsc v)$ horizontally from $q$ and denote by $F(\mathsc v)$ its endpoint at time~1; so $\pi\circ F=\exp_p$.
+
+Note that $F$ is horizontal.
+Indeed, vary $\mathsc v$ and use horizontal transport along each geodesic to trivialize the bundle near the lifted variation.
+In these coordinates the vertical component of the variation starts at zero and its derivative is given, up to sign, by the curvature.
+Hence it stays zero.
+
+In particular, near $0$ the map $F$ parametrizes a horizontal section.
+Glue the images of all local horizontal sections wherever they meet; let $X$ be the component of $q$.
+This makes sense since two such sections that meet agree locally.
+Equip $X$ with the metric $\pi^*g$, where $g$ is the metric on $M$.
+
+If $X$ is complete, then $\pi|_X$ is a covering, hence an isometry, and we are done.
+
+Suppose $X$ is incomplete.
+Among all unit-speed geodesics in $X$ starting at $q$, choose one with shortest lifetime, say $R$.
+This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
+
+Our geodesic stops in $X$, but in $Q$ it has an endpoint $b=F(R\cdot\theta)$,
+where $\theta$ is the initial velocity of its projection.
+No local horizontal section can pass thru $b$.
+Otherwise, such a section would extend $X$.
+
+By the Hopf--Rinow argument, closed balls about $q$ in $X$ of radius less than $R$ are compact.
+Hence for every unit vector $\eta\in\T_pM$ with $F(R\cdot\eta)=b$, the curve $t\mapsto F(t\cdot\eta)$ is minimizing in $X$ on $[0,R)$.
+
+We shall construct a local horizontal section thru $b$.
+
 
 \end{document}
+
+\section{Totally geodesic submanifolds}\label{sec:planes}
+
+Think of a point $(p,\tilde p,\iota)$ of the rolling space as the graph of $\iota$ in $\T_{(p,\tilde p)}(M\times\tilde M)$.
+Rolling amounts to parallel translation of this plane along a curve tangent to the moving plane.
+
+\begin{thm}{Theorem}\label{thm:planes}
+Let $N$ be a complete Riemannian manifold with curvature tensor $R$ and let $V\subset\T_pN$ be a linear subspace.
+Along each geodesic $\gamma$ starting at $p$ with $\dot\gamma(0)\in V$, denote by $V_t$ the parallel translate of $V$ to $\gamma(t)$.
+Suppose that
+\[R(V_t,V_t)V_t\subset V_t\]
+for all such $\gamma$ and all $t$.
+Then there is a complete connected totally geodesic immersed submanifold with tangent space $V$ at $p$ and image $\exp_p V$.
+\end{thm}
+
+In \href{https://doi.org/10.1090/S0002-9904-1960-10391-6}{Robert Hermann's theorem} one also has to check geodesics with one break.
+The new velocity must lie in the translated plane.
+
+\parit{Proof of \ref{thm:ambrose+} modulo \ref{thm:planes}.}
+Take $N=M\times\tilde M$ and let $V$ be the graph of $\iota$.
+By the metric identity in \ref{thm:ambrose+}, each regular patch of $\exp_{(p,\tilde p)}V$ is the graph of a local isometry, hence totally geodesic.
+Along each radial geodesic the singular times are isolated.
+Between them the tangent planes are parallel and curvature invariant.
+
+At a singular time $t$, both limiting planes contain the values $J(t)$ of all Jacobi fields with $J(0)=0$ and $J'(0)\in V$, as well as the derivatives $J'(t)$ of those that vanish at $t$.
+These two spaces are orthogonal by the Wronskian identity and their dimensions add up to $n$.
+Thus the planes agree and \ref{thm:planes} applies.
+
+On the resulting submanifold, both projections halve the induced metric at $(p,\tilde p)$ and hence everywhere by parallel translation.
+By completeness both are coverings and, by simple connectivity of the factors, the submanifold is the graph of an isometry.
+\qeds
