@@ -83,7 +83,7 @@ but the limits of the differentials agree at conjugate points.
 The latter follows since both one-sided limits take $\mathsc j$ and $\mathsc j'$ to the corresponding fields and derivatives along $\tilde\gamma$ and $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
 
 At each nonconjugate time the rolling lies on a local horizontal section.
-By continuity, the curvature along the entire $\bm{\gamma}$.
+By continuity, the curvature vanishes along the entire $\bm{\gamma}$.
 By \ref{prop:horizontal-section} we get a local isometry $M\to\tilde M$ with the prescribed initial data.
 It is a covering by completeness and hence an isometry.
 \qeds
@@ -93,7 +93,7 @@ It is a covering by completeness and hence an isometry.
 
 \parbf{Proof of \ref{prop:horizontal-section}}: \textit{the first missing point.}
 Choose a geodesic $\gamma(t)=\exp_p(t\cdot\mathsc v)$ that starts at $p$;
-let $\bm{\gamma}$ be its horizontally lift starting at $\bm{p}$.
+let $\bm{\gamma}$ be its horizontal lift starting at $\bm{p}$.
 Set $\bm{f}(\mathsc v)=\bm{\gamma}(1)$, so $\pi\circ \bm{f}=\exp_p$.
 
 Note that $\bm{f}$ is horizontal.
@@ -104,10 +104,10 @@ Note that
 \[0=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}]=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}-\bm{\mathsc z}]+\partial_t\bm{\mathsc z},\]
 where the last derivative is taken with respect to the horizontal shift.
 Since curvature vanishes, so does $[\partial_t\bm{\varphi},\partial_s\bm{\varphi}-\bm{\mathsc z}]$.
-It remains to note that $\bm{\mathsc z}$ vanishes at $t=0$
+It remains to note that $\bm{\mathsc z}$ vanishes at $t=0$.
 
 
-In particular, $\bm{f}$ defines a horizontal section near $0$.
+In particular, $\bm{f}$ defines a horizontal section near $p$.
 Glue the images of all local horizontal sections wherever they meet;
 let $\bm{\Sigma}$ be the component of $\bm{p}$.
 This makes sense since two such sections that meet agree locally.
@@ -118,7 +118,7 @@ Otherwise $\pi|_{\bm{\Sigma}}$ is a covering $\bm{\Sigma}\to M$, which has to be
 
 Among all unit-speed geodesics in $\bm{\Sigma}$ starting at~$\bm{p}$, choose one, say $\bm{\gamma}\colon t\z\mapsto \bm{f}(t\cdot \mathsc u)$, with shortest lifetime, say~$T$.
 This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
-Let $\gamma=\pi\circ\hat\gamma$; it is a geodesic in $M$.
+Let $\gamma=\pi\circ\bm{\gamma}$; it is a geodesic in $M$.
 
 Our geodesic stops in $\bm{\Sigma}$, but in $\bm{M}$ it has an endpoint, say $\bm{q}=\bm{\gamma}(T)$.
 No local horizontal section can pass thru~$\bm{q}$;
@@ -147,7 +147,7 @@ By compactness, $\bm{\sigma}$ is horizontal near $y$.
 Set $\bm{y}=\bm{\sigma}(y)$.
 
 Note that $|\bm{p}-\bm{y}|_{\bm{\Sigma}}=T-s$, so $[yz]$ lies on a radial geodesic from $p$,
-and the lift $[\bm{y}\bm{z}]$ of $[yz]$ continues a radial lift from $\bm{p}$.
+so the lift $[\bm{y}\bm{z}]$ of $[yz]$ continues a radial lift from $\bm{p}$.
 
 Go from $q$ to $z$ directly or via $y$.
 Lift both paths horizontally from $\bm{q}$.
@@ -184,7 +184,7 @@ Since $[qw]$ lifts into $\bm{\sigma}(D)$, the claim follows.
 The norm of the curvature at the moving endpoint changes from $0$ to $K$.
 Since it is locally Lipschitz, we get
 \[K\leqslant C\cdot s^2\cdot K,\]
-where $C$ is a new constant that independent of $s$ and $\varepsilon$.
+where $C$ is a new constant that is independent of $s$ and $\varepsilon$.
 Thus $K=0$ for small~$s$.
 
 So the endpoint stays fixed for any $z\in D$.
