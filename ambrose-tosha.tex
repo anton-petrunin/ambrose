@@ -108,21 +108,21 @@ In these coordinates the vertical component of the variation starts at zero and 
 Hence it stays zero.
 
 In particular, near $0$ the map $F$ parametrizes a horizontal section.
-Glue the images of all local horizontal sections wherever they meet; let $X$ be the component of $q$.
+Glue the images of all local horizontal sections wherever they meet; let $\Sigma$ be the component of $q$.
 This makes sense since two such sections that meet agree locally.
-Equip $X$ with the metric the pullback metric from $M$ along $\pi$.
+Equip $\Sigma$ with the metric the pullback metric from $M$ along $\pi$.
 
-If $X$ is complete, then $\pi|_X$ is a covering, hence an isometry, and we are done.
+We can assume that $\Sigma$ is not complete.
+Otherwise $\pi|_\Sigma$ is a covering, hence an isometry, and we are done.
 
-Suppose $X$ is incomplete.
-Among all unit-speed geodesics in $X$ starting at~$q$, choose one, say $t\mapsto F(t\cdot \mathsc u)$, with shortest lifetime, say~$R$.
+Among all unit-speed geodesics in $\Sigma$ starting at~$q$, choose one, say $t\mapsto F(t\cdot \mathsc u)$, with shortest lifetime, say~$R$.
 This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
 
-Our geodesic stops in $X$, but in $Q$ it has an endpoint $b=F(R\cdot\mathsc u)$.
-No local horizontal section can pass thru~$b$; otherwise, such a section would extend $X$.
+Our geodesic stops in $\Sigma$, but in $Q$ it has an endpoint $b=F(R\cdot\mathsc u)$.
+No local horizontal section can pass thru~$b$; otherwise, such a section would extend $\Sigma$.
 
-By the Hopf--Rinow argument, closed balls about $q$ in $X$ of radius less than $R$ are compact.
-Hence for every unit vector $\mathsc w\in\T_pM$ with $F(R\cdot\mathsc w)=b$, the curve $t\mapsto F(t\cdot\mathsc w)$ is minimizing in $X$ on $[0,R)$.
+By the Hopf--Rinow argument, closed balls about $q$ in $\Sigma$ of radius less than $R$ are compact.
+Hence for every unit vector $\mathsc w\in\T_pM$ with $F(R\cdot\mathsc w)=b$, the curve $t\mapsto F(t\cdot\mathsc w)$ is minimizing in $\Sigma$ on $[0,R)$.
 In particular, $R$ is the first conjugate time moment along $\gamma\colon t\mapsto \exp_p(t\cdot \mathsc u)$.
 
 It remains to construct a local horizontal section thru $b$.
