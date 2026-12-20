@@ -106,9 +106,11 @@ Given $\mathsc v\in\T_pM$, lift the geodesic $t\z\mapsto\exp_p(t\cdot\mathsc v)$
 
 Note that $F$ is horizontal.
 Indeed, consider the map $\Phi\colon(s,t)\mapsto F(t\cdot (\mathsc v+s\mathsc w))$.
-Let $\mathsc z$ be the vertical component of $\partial_s\Phi$.
-Note that $[\partial_t\Phi,\partial_s\Phi]=\partial_t\mathsc z$, where the derivative is taken with respect to the horizontal shift.
-Since curvature vanishes, so does the bracket.
+Let $\mathsc z$ be the vertical component of $\partial_s\Phi$, so $\partial_s\Phi-\mathsc z$ is horizontal.
+Note that
+\[0=[\partial_t\Phi,\partial_s\Phi]=[\partial_t\Phi,\partial_s\Phi-\mathsc z]+\partial_t\mathsc z,\]
+where the last derivative is taken with respect to the horizontal shift.
+Since curvature vanishes, so does $[\partial_t\Phi,\partial_s\Phi-\mathsc z]$.
 It remains to note that $\mathsc z$ vanishes at $t=0$
 
 In particular, near $0$ the map $F$ parametrizes a horizontal section.
