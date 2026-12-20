@@ -54,7 +54,7 @@ We have tried to write up the proof with as much care and affection as if it wer
 
 The following construction was the main missing ingredient in our attempts to solve the problem.
 It already appears implicitly in the work of Warren Ambrose \cite[p.~354]{ambrose1956}.
-For a detailed description of the rolling manifold and its connection, see Erlend Grong \cite[Sections 3.1--3.2]{grong2016}.
+A detailed description of the rolling manifold and its connection is given by Erlend Grong \cite[Sections 3.1--3.2]{grong2016}.
 
 Given two complete oriented Riemannian $n$-manifolds $M$ and $\tilde M$, consider their \emph{rolling manifold}, say $\bm{M}$, of all triples
 $\bm{p}=(p,\tilde p, \iota)$, where $p\in M$, $\tilde p\in \tilde M$ and $\iota$ is an orientation-preserving  linear isometry $\T_p\to \T_{\tilde p}$.
@@ -63,7 +63,7 @@ $\bm{p}=(p,\tilde p, \iota)$, where $p\in M$, $\tilde p\in \tilde M$ and $\iota$
 Choose a point $\bm{p}=(p,\tilde p, \iota)\in \bm{M}$.
 Let $\gamma(t)=\exp_p(t\cdot\mathsc v)$ be a geodesic in $(M,g)$ and $\tilde\gamma(t)=\exp_{\tilde p}(t\cdot\iota(\mathsc v))$ be the corresponding geodesic in $(\tilde M,\tilde g)$.
 Denote by $\tau_t$ and $\tilde \tau_t$ the parallel translations along $\gamma$ and $\tilde\gamma$ from $0$ to $t$.
-The curve $\bm{\gamma}$ in $\bm{M}$ defined by $\bm{\gamma}\colon t\mapsto (\gamma(t),\tilde\gamma(t),\tilde \tau_t\circ \iota\circ\tau_t^{-1})$ will be called a \emph{rolling} along $\gamma$.
+The curve $\bm{\gamma}$ in $\bm{M}$ defined by $\bm{\gamma}\colon t\mapsto (\gamma(t),\tilde\gamma(t),\tilde \tau_t\circ \iota\circ\tau_t^{-1})$ will be called a \emph{rolling} along~$\gamma$.
 This defines rolling along broken geodesics, one leg at a time.
 Furthermore, rolling can be naturally extended to piecewise smooth curves in $M$.
 
@@ -76,13 +76,13 @@ Let $\pi\colon \bm{M}\to M$ be a smooth fiber bundle
 with an Ehresmann connection over a complete simply connected Riemannian manifold~$M$.
 Assume there is a point $\bm{p}\in \bm{M}$ such that every geodesic starting at $p=\pi(\bm{p})$ admits a horizontal lift starting at $\bm{p}$.
 Assume also that the curvature of the connection vanishes along every such lift.
-Then there is a unique horizontal section $\bm{\sigma}\colon M\to \bm{M}$ such that $\bm{\sigma}(p)=\bm{p}$.
+Then there is a unique horizontal section thru $\bm{\sigma}(p)=\bm{p}$.
 \end{thm}
 
 \section{Proofs}
 
 \parbf{Proof of \ref{thm:ambrose+} modulo \ref{prop:horizontal-section}.}
-Choose orientations on $M$ and $\tilde M$ that agree with $\iota$.
+Choose orientations on $M$ and $\tilde M$ that agree with~$\iota$.
 Note that local horizontal sections are precisely the maps
 \[x\mapsto(x,f(x),d_xf)\]
 for orientation-preserving local isometries $f$.
@@ -108,20 +108,20 @@ It is a covering by completeness and hence an isometry.
 \parbf{Proof of \ref{prop:horizontal-section}}: \textit{the first missing point.}
 Choose a geodesic $\gamma(t)=\exp_p(t\cdot\mathsc v)$ that starts at $p$;
 let $\bm{\gamma}$ be its horizontal lift starting at $\bm{p}$.
-Set $\bm{f}(\mathsc v)=\bm{\gamma}(1)$, so $\pi\circ \bm{f}=\exp_p$.
+Set $\bm{\exp}_{\bm{p}}(\mathsc v)=\bm{\gamma}(1)$, so $\pi\circ \bm{\exp}_{\bm{p}}=\exp_p$.
 
-Note that $\bm{f}$ is horizontal.
+Note that $\bm{\exp}_{\bm{p}}$ is horizontal.
 Indeed, consider the map
-\[\bm{\varphi}\colon(s,t)\mapsto \bm{f}(t\cdot (\mathsc v+s\mathsc w)).\]
-Let $\bm{\mathsc z}$ be the vertical component of $\partial_s\bm{\varphi}$, so $\partial_s\bm{\varphi}-\bm{\mathsc z}$ is horizontal.
+\[\bm{\varphi}\colon(s,t)\mapsto \bm{\exp}_{\bm{p}}(t\cdot (\mathsc v+s\mathsc w)).\]
+Let $\mathsc{\bfseries z}$ be the vertical component of $\partial_s\bm{\varphi}$, so $\partial_s\bm{\varphi}-\mathsc{\bfseries z}$ is horizontal.
 Note that
-\[0=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}]=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}-\bm{\mathsc z}]+\partial_t\bm{\mathsc z},\]
+\[0=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}]=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}-\mathsc{\bfseries z}]+\partial_t\mathsc{\bfseries z},\]
 where the last derivative is taken with respect to the horizontal shift.
-Since curvature vanishes, so does $[\partial_t\bm{\varphi},\partial_s\bm{\varphi}-\bm{\mathsc z}]$.
-It remains to note that $\bm{\mathsc z}$ vanishes at $t=0$.
+Since curvature vanishes, so does $[\partial_t\bm{\varphi},\partial_s\bm{\varphi}-\mathsc{\bfseries z}]$.
+It remains to note that $\mathsc{\bfseries z}$ vanishes at $t=0$.
 
 
-In particular, $\bm{f}$ defines a horizontal section near $p$.
+In particular, $\bm{\exp}_{\bm{p}}$ defines a horizontal section near $p$.
 Glue the images of all local horizontal sections wherever they meet;
 let $\bm{\Sigma}$ be the component of $\bm{p}$.
 This makes sense since two such sections that meet agree locally.
@@ -130,7 +130,7 @@ Equip $\bm{\Sigma}$ with the pullback metric from $M$ along $\pi$.
 We can assume that $\bm{\Sigma}$ is not complete.
 Otherwise $\pi|_{\bm{\Sigma}}$ is a covering $\bm{\Sigma}\to M$, which has to be an isometry, and we are done.
 
-Among all unit-speed geodesics in $\bm{\Sigma}$ starting at~$\bm{p}$, choose one, say $\bm{\gamma}\colon t\z\mapsto \bm{f}(t\cdot \mathsc u)$, with the shortest lifetime, say~$T$.
+Among all unit-speed geodesics in $\bm{\Sigma}$ starting at~$\bm{p}$, choose one, say $\bm{\gamma}\colon t\z\mapsto \bm{\exp}_{\bm{p}}(t\cdot \mathsc u)$, with the shortest lifetime, say~$T$.
 This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
 Let $\gamma=\pi\circ\bm{\gamma}$; it is a geodesic in $M$.
 
@@ -151,9 +151,15 @@ Thus the following set
 \[Y=\set{y\in\cB(q,2\cdot s)_M}{\bm{\sigma}(y)\in\cB(\bm{p},T-s)_{\bm{\Sigma}}}\]
 is compact for some small $s>0$.
 
+\begin{figure}[h!]
+\centering
+\includegraphics{mppics/pic-10}
+\end{figure}
+
+
 For each $y\in Y$, the open ball $\oB(y,s)_M$ lifts horizontally to $\bm{\Sigma}$;
 in particular all radii of $\oB(y,s)_M$ can be lifted starting from $\bm{\sigma}(y)$ to $\bm{\Sigma}$.
-Note that $q\notin \oB(y,s)_M$, but $\dist_Yq=s$ since $\gamma(T-s)\in Y$.
+Since $\gamma(T-s)\in Y$, we have $\dist_Yq=s$, but $q\z\notin \oB(y,s)_M$.
 If $|q-y|_M=s$, then our horizontal section extends continuously to $q$ with value $\bm{q}$.
 By convexity, it lifts the segments from $q$ in $\oB(y,s)_M$ and hence agrees with $\bm{\sigma}$ there.
 
@@ -203,7 +209,7 @@ where $C$ is a new constant that is independent of $s$ and $\varepsilon$.
 Thus $K=0$ for small~$s$.
 
 So the endpoint stays fixed for any $z\in D$.
-As in the case of $\bm{f}$, the vanishing of the curvature on $\bm{\sigma}(D)$ implies that $\bm{\sigma}$ is horizontal near $q$.
+As in the case of $\bm{\exp}_{\bm{p}}$, the vanishing of the curvature on $\bm{\sigma}(D)$ implies that $\bm{\sigma}$ is horizontal near $q$.
 This contradicts the choice of $\bm{q}$ and proves \ref{prop:horizontal-section}.
 \qeds
 

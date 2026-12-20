@@ -18,13 +18,12 @@ lib/*
 *.blg
 *.xml
 *.kilepr
-*.mps
 *.mpx
 *mptextmp.mp
 *mpxerr.tex
 *.maf
 *.zip
-*.eps
 *.pdf
+*.eps
 *eps-converted-to.pdf
 *~
