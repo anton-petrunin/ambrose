@@ -24,7 +24,8 @@ pdfauthor={\theauthors}}
 \maketitle
 
 \begin{abstract}
-We present a solution of Ambrose's problem about recovering a Riemannian manifold from radial data from a single point.
+We present
+a solution to Ambrose's problem of recovering a Riemannian manifold from radial data from a single point.
 The proof is based on rolling one manifold on another.
 \end{abstract}
 
@@ -32,7 +33,7 @@ The proof is based on rolling one manifold on another.
 
 \begin{thm}{Theorem}\label{thm:ambrose+}
 Let $M$ and $\tilde M$ be complete simply connected smooth Riemannian $n$-manifolds,
-and let $\iota\colon \T_pM\to\T_{\tilde p}\tilde M$ be a linear isometry between tangent spaces at $p\in M$ and $\tilde p\in\tilde M$ such that the pulled back metrics along
+and let $\iota\colon \T_pM\to\T_{\tilde p}\tilde M$ be a linear isometry between tangent spaces at $p\in M$ and $\tilde p\in\tilde M$ such that the pullbacks of the metrics by
 $\exp_p$ and $\exp_{\tilde p}\circ \iota$ coincide;
 that is,
 \[\exp_p^*g=(\exp_{\tilde p}\circ \iota)^*\tilde g,\]
@@ -41,18 +42,18 @@ Then $\exp_p\mathsc v\mapsto (\exp_{\tilde p}\circ \iota)\mathsc v$ defines an i
 
 \end{thm}
 
-This answers a question posed by Warren Ambrose \cite{ambrose1956};
-he formulated it equivalently, comparing parallel translations of curvature tensor in radial directions at $p$ and $\tilde p$.
+This answers a question posed by Warren Ambrose \cite{ambrose1956}.
+He phrased the question in terms of the curvature tensors transported back to $p$ and $\tilde p$ along corresponding geodesics.
 The problem was settled in dimension 2, for analytic metrics, and for generic metrics; see \cite{hebda1994, hebda2010, itoh, ardoy} and the references therein.
 
-We tried to solve it for several years and advertised it verbally and in print \cite{petrunin2022},
+We tried to solve it for several years and advertised it by word of mouth and in print \cite{petrunin2022},
 but it was solved by AI (GPT-6.3 Astra).
 We have tried to write up the proof with as much care and affection as if it were our own.
 
 \section{Rolling manifold}\label{sec:rolling-space}
 
-The following construction was the main missing point in our attempts to prove the conjecture.
-Implicitly it appears already in the work of Warren Ambrose \cite[p.~354]{ambrose1956}.
+The following construction was the main missing ingredient in our attempts to prove the conjecture.
+It already appears implicitly in the work of Warren Ambrose \cite[p.~354]{ambrose1956}.
 For a detailed description of the rolling manifold and its connection, see Erlend Grong \cite[Sections 3.1--3.2]{grong2016}.
 
 Given two complete oriented Riemannian $n$-manifolds $M$ and $\tilde M$, consider their \emph{rolling manifold}, say $\bm{M}$, of all triples
@@ -63,7 +64,7 @@ Choose a point $\bm{p}=(p,\tilde p, \iota)\in \bm{M}$.
 Let $\gamma(t)=\exp_p(t\cdot\mathsc v)$ be a geodesic in $(M,g)$ and $\tilde\gamma(t)=\exp_{\tilde p}(t\cdot\iota(\mathsc v))$ be the corresponding geodesic in $(\tilde M,\tilde g)$.
 Denote by $\tau_t$ and $\tilde \tau_t$ the parallel translations along $\gamma$ and $\tilde\gamma$ from $0$ to $t$.
 The curve $\bm{\gamma}$ in $\bm{M}$ defined by $\bm{\gamma}\colon t\mapsto (\gamma(t),\tilde\gamma(t),\tilde \tau_t\circ \iota\circ\tau_t^{-1})$ will be called a \emph{rolling} along $\gamma$.
-Applying this definition sequentially for a concatenation of geodesics in $M$, we get a rolling along a broken geodesic in $M$;
+Applying this definition successively to the legs of a broken geodesic in $M$, we get a rolling along a broken geodesic in $M$;
 furthermore, rolling can be naturally extended to piecewise smooth curves in $M$.
 
 The rolling manifold $\bm{M}$ comes with a natural projection $\pi\colon \bm{M}\to M$, so $\bm{M}$ bundles over $M$ with the oriented orthonormal frame bundle over $\tilde M$ as fiber.
@@ -72,8 +73,7 @@ The theorem will follow from the next proposition.
 
 \begin{thm}{Key proposition}\label{prop:horizontal-section}
 Let $\pi\colon \bm{M}\to M$ be a smooth fiber bundle
-with an Ehresmann connection over a complete simply connected
-Riemannian manifold~$M$.
+with an Ehresmann connection over a complete simply connected Riemannian manifold~$M$.
 Assume there is a point $\bm{p}\in \bm{M}$ such that every geodesic starting at $p=\pi(\bm{p})$ admits a horizontal lift starting at $\bm{p}$ and that the curvature of the connection vanishes at every point of every such lift.
 Then there is a unique horizontal section $\bm{\sigma}\colon M\to \bm{M}$ such that $\bm{\sigma}(p)=\bm{p}$.
 \end{thm}
@@ -86,13 +86,13 @@ Note that local horizontal sections are precisely the maps
 \[x\mapsto(x,f(x),d_xf)\]
 for orientation-preserving local isometries $f$.
 
-Let $\bm{\gamma}$ be a rolling from $\bm{p}=(p,\tilde p,\iota)$ along a geodesic $\gamma$ starting at $p$, and  $\tilde\gamma$ is the corresponding geodesic in $\tilde M$.
+Let $\bm{\gamma}$ be a rolling from $\bm{p}=(p,\tilde p,\iota)$ along a geodesic $\gamma$ starting at $p$, and let $\tilde\gamma$ be the corresponding geodesic in $\tilde M$.
 Let $t$ be a nonconjugate time of $\gamma$;
 that is, all vectors $\mathsc j(t)$ span the whole $\T_{\gamma(t)}$;
 here $\mathsc j$ denotes a Jacobi field along $\gamma$ with $\mathsc j(0)=0$.
 The metric identity in \ref{thm:ambrose+} gives a local isometry $f_t$ that maps $\gamma(t)$ to $\tilde \gamma(t)$.
-The differentials of $f_t$ are parallel along $\gamma$ on the intervals between the conjugate moments,
-but the limits of the differentials agree at conjugate points.
+The differentials $d_{\gamma(t)}f_t$ are parallel along $\gamma$ between conjugate times.
+At each conjugate time the two one-sided limits agree.
 The latter follows since both one-sided limits take $\mathsc j$ and $\mathsc j'$ to the corresponding fields and derivatives along $\tilde\gamma$ and $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
 
 At each nonconjugate time the rolling lies on a local horizontal section.
@@ -129,7 +129,7 @@ Equip $\bm{\Sigma}$ with the pullback metric from $M$ along $\pi$.
 We can assume that $\bm{\Sigma}$ is not complete.
 Otherwise $\pi|_{\bm{\Sigma}}$ is a covering $\bm{\Sigma}\to M$, which has to be an isometry, and we are done.
 
-Among all unit-speed geodesics in $\bm{\Sigma}$ starting at~$\bm{p}$, choose one, say $\bm{\gamma}\colon t\z\mapsto \bm{f}(t\cdot \mathsc u)$, with shortest lifetime, say~$T$.
+Among all unit-speed geodesics in $\bm{\Sigma}$ starting at~$\bm{p}$, choose one, say $\bm{\gamma}\colon t\z\mapsto \bm{f}(t\cdot \mathsc u)$, with the shortest lifetime, say~$T$.
 This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
 Let $\gamma=\pi\circ\bm{\gamma}$; it is a geodesic in $M$.
 
