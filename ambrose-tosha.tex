@@ -55,7 +55,7 @@ furthermore, rolling can be naturally extended to piecewise smooth curves in $M$
 
 The rolling manifold $Q$ comes with a natural projection $\pi\colon Q\to M$, so $Q$ bundles over $M$ with the oriented orthonormal frame bundle $\F\tilde M$ over $\tilde M$ as fiber.
 Let us equip this bundle with an Ehresmann connection by declaring that all rollings are horizontal.
-The theorem will follows from the the next proposition.
+The theorem will follow from the next proposition.
 
 \begin{thm}{Key proposition}\label{prop:horizontal-section}
 Let $\pi\colon Q\to M$ be a smooth fiber bundle
@@ -78,19 +78,19 @@ Note that local horizontal sections are precisely the maps
 \[x\mapsto(x,f(x),d_xf)\]
 for orientation-preserving local isometries $f$.
 
-Roll from $(p,\tilde p,\iota)$ along a geodesic $\gamma$ starting at $p$;
+Roll from $q=(p,\tilde p,\iota)$ along a geodesic $\gamma$ starting at $p$;
 denote by $\tilde\gamma$ the corresponding geodesic in $\tilde M$.
 Let $t$ be a nonconjugate time of $\gamma$;
 that is, all vectors $\mathsc j(t)$ span the whole $\T_{\gamma(t)}$;
 here $\mathsc j$ denote a Jacobi field along $\gamma$ with $\mathsc j(0)=0$.
-The metric identity in \ref{thm:ambrose+} gives a local isometry $f_t$ that maps $\tilde \gamma(t)$ to $\gamma(t)$.
-The differentials $f_t$ are parallel along $\gamma$ between the conjugate moments.
-Note that their limits agree at each conjugate points.
-This follows since both one-sided limits take radial Jacobi fields and their derivatives to the corresponding fields and derivatives along $\tilde\gamma$ and $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
+The metric identity in \ref{thm:ambrose+} gives a local isometry $f_t$ that maps $\gamma(t)$ to $\tilde \gamma(t)$.
+The differentials of $f_t$ are parallel along $\gamma$ on the intervals between the conjugate moments,
+but the limits of the differentials agree at conjugate points.
+This follows since both one-sided limits take $\mathsc j$ and $\mathsc j'$ to the corresponding fields and derivatives along $\tilde\gamma$ and $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
 
-Note that $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
-Therefore we can extend those to all $t$.
-Recall that at any time $t$ the values $J(t)$ of Jacobi fields with $J(0)=0$ and the derivatives $J'(t)$ of those that vanish at $t$ span complementary orthogonal subspaces.
+
+
+
 
 At each nonconjugate time the rolling lies on a local horizontal section.
 Hence the curvature vanishes along the entire rolling by continuity.
@@ -102,12 +102,14 @@ It is a covering by completeness and hence an isometry.
 
 
 \parbf{Proof of \ref{prop:horizontal-section}}: \textit{the first missing point.}
-Given $\mathsc v\in\T_pM$, lift the geodesic $t\mapsto\exp_p(t\cdot\mathsc v)$ horizontally from $q$ and denote by $F(\mathsc v)$ its endpoint at time~1; so $\pi\circ F=\exp_p$.
+Given $\mathsc v\in\T_pM$, lift the geodesic $t\z\mapsto\exp_p(t\cdot\mathsc v)$ horizontally from $q$ and denote by $F(\mathsc v)$ its endpoint at time~1; so $\pi\circ F=\exp_p$.
 
 Note that $F$ is horizontal.
-Indeed, vary $\mathsc v$ and use horizontal transport along each geodesic to trivialize the bundle near the lifted variation.
-In these coordinates the vertical component of the variation starts at zero and its derivative is given, up to sign, by the curvature.
-Hence it stays zero.
+Indeed, consider the map $\Phi\colon(s,t)\mapsto F(t\cdot (\mathsc v+s\mathsc w))$.
+Let $\mathsc z$ be the vertical component of $\partial_s\Phi$.
+Note that $[\partial_t\Phi,\partial_s\Phi]=\partial_t\mathsc z$, where the derivative is taken with respect to the horizontal shift.
+Since curvature vanishes, so does the bracket.
+It remains to note that $\mathsc z$ vanishes at $t=0$
 
 In particular, near $0$ the map $F$ parametrizes a horizontal section.
 Glue the images of all local horizontal sections wherever they meet;
@@ -118,15 +120,15 @@ Equip $\Sigma$ with the pullback metric from $M$ along $\pi$.
 We can assume that $\Sigma$ is not complete.
 Otherwise $\pi|_\Sigma$ is a covering $\Sigma\to M$, which has to be an isometry, and we are done.
 
-Among all unit-speed geodesics in $\Sigma$ starting at~$q$, choose one, say $t\z\mapsto F(t\cdot \mathsc u)$, with shortest lifetime, say~$R$.
+Among all unit-speed geodesics in $\Sigma$ starting at~$q$, choose one, say $\hat \gamma\colon t\z\mapsto F(t\cdot \mathsc u)$, with shortest lifetime, say~$R$.
 This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
 
-Our geodesic stops in $\Sigma$, but in $Q$ it has an endpoint $\hat b=F(R\cdot\mathsc u)$.
-No local horizontal section can pass thru~$\hat b$; otherwise, such a section would extend $\Sigma$.
+Our geodesic stops in $\Sigma$, but in $Q$ it has an endpoint, say $\hat b=\hat \gamma(R)$.
+No local horizontal section can pass thru~$\hat b$;
+otherwise it would agree with $\Sigma$ at $\hat \gamma(t)$ for $t\approx R$ and thus would extend $\Sigma$.
 
-By the Hopf--Rinow argument, closed balls about $q$ in $\Sigma$ of radius less than $R$ are compact.
-Hence for every unit vector $\mathsc w\in\T_pM$ with $F(R\cdot\mathsc w)=\hat b$, the curve $t\mapsto F(t\cdot\mathsc w)$ is minimizing in $\Sigma$ on $[0,R)$.
-In particular, $R$ is the first conjugate time moment along $\gamma\colon t\mapsto \exp_p(t\cdot \mathsc u)$.
+%Hence for every unit vector $\mathsc w\in\T_pM$ with $F(R\cdot\mathsc w)=\hat b$, the curve $t\mapsto F(t\cdot\mathsc w)$ is minimizing in $\Sigma$ on $[0,R)$.
+%In particular, $R$ is the first conjugate time moment along $\gamma\colon t\mapsto \exp_p(t\cdot \mathsc u)$.
 
 It remains to construct a local horizontal section thru $\hat b$.
 
@@ -136,62 +138,61 @@ Lift short geodesics from $b$ horizontally starting at $\hat b$.
 Their endpoints define a section, say $\sigma$, near $b$.
 We have to show that $\sigma$ is horizontal.
 
-Consider the compact set
+By the Hopf--Rinow argument, for $s>0$ closed balls $\cB(q,R-s)_\Sigma$ in $\Sigma$ are compact.
+Thus the following set
 \[Y=\set{y\in\cB(b,2\cdot s)_M}{\sigma(y)\in\cB(q,R-s)_\Sigma}\]
-for some small $s>0$.
+is compact for some small $s>0$.
 
-For each $y\in Y$, we can lift all radii of $\oB(y,s)_M$ from $\sigma(y)$ in $\Sigma$.
-Note that $b\notin \oB(y,s)_M$ since the lift of $[yb]$ ends at $\hat b\notin\Sigma$.
-Since $\gamma(R-s)\in Y$, we get $\dist(b,Y)=s$.
+For each $y\in Y$, the open ball $\oB(y,s)_M$ lifts horizontally to $\Sigma$;
+in particular all radii of $\oB(y,s)_M$ are lifted to $\Sigma$.
+Note that $b\notin \oB(y,s)_M$, but $\dist_Yb=s$ since $\gamma(R-s)\in Y$.
 If $|b-y|=s$, then our horizontal section extends continuously to $b$ with value $\hat b$.
 By convexity, it lifts the segments from $b$ into $\oB(y,s)_M$ and hence agrees with $\sigma$ there.
 
 Now take $z$ close to $b$ and let $y$ be a nearest point in $Y$ to $z$.
 By compactness, $\sigma$ is horizontal near $y$.
 
-Take a shortest path in $\Sigma$ from $q$ to $\sigma(y)$.
-Its projection continues along $[yz]$ without a break.
-Otherwise we could move $y$ slightly, shortening both the projected path and $[yz]$.
-Since $\sigma$ is horizontal near $y$, the moved point would still lie in $Y$, a contradiction.
+Take a minimizing geodesic in $\Sigma$ from $q$ to $\sigma(y)$.
+Since $y\in Y$ is nearest to $z$, the projection the geodesic continues along $[yz]$ without a break.
 
 Go from $b$ to $z$ directly or via $y$.
 Lift both paths horizontally from $\hat b$.
-The curvature vanishes along the lift of $[yz]$ since it continues a radial lift from $q$.
+Since $[yz]$ continues a radial lift from $q$,
+the curvature vanishes along the lift of $[yz]$.
 
 It remains to show that the two lifts have the same endpoint.
 
 \parit{Closing the triangle.}
-Choose a small $\varepsilon>0$ so small that $\sigma$ is horizontal near every $y\in Y$ with $|b-y|\le s+\varepsilon$.
+Choose a small $\varepsilon>0$ so that $\sigma$ is horizontal near every $y\in Y$ with $|b-y|\leqslant s+\varepsilon$.
 This is possible by compactness.
 
 Consider the set $D$ swept out by all paths of length at most $s+\varepsilon$ from $b$ to~$Y$.
 Note that $D$ is a compact neighborhood of $b$.
 
-Use fixed local coordinates near $b$ and $\hat b$.
-Let $B$ be the maximum of the norm of the curvature on $\sigma(D)$ and suppose it is attained at $\sigma(z)$.
+Fix local coordinates near $b$ and $\hat b$.
+Let $K$ be the maximum of the norm of the curvature on $\sigma(D)$ and suppose it is attained at $\sigma(z)$.
 
 Take a nearest point $y\in Y$ to $z$.
-Since $|b-y|\le s+\varepsilon$, we can use the detour constructed above.
+Since $|b-y|\leqslant s+\varepsilon$, we can use the detour constructed above.
 Note that for any $w\in[yz]$ the broken line $bwy$ has length at most $s+\varepsilon$.
 In particular, $[bw]\subset D$.
 
 Slide $w$ from $y$ to $z$ along $[yz]$.
 Lift the broken line $bwz$ horizontally from $\hat b$ and watch its endpoint in the fiber over $z$.
 
-We claim that the endpoint traces a curve of length at most $C\cdot s^2\cdot B$.
+We claim that the endpoint traces a curve of length at most $C\cdot s^2\cdot K$.
 Indeed, its velocity is given, up to sign, by the integral of the curvature applied to the velocity and the variation field of the broken line.
 Each value is carried to the endpoint by the differential of the remaining horizontal transport.
 These differentials are uniformly bounded by smooth dependence on the endpoints of short segments.
 
-The side $[wz]$ sweeps no area.
-The side $[bw]$ sweeps a cone over $[yz]$ in normal coordinates at $b$, so the swept area is at most $C\cdot s^2$.
+The side $[bw]$ sweeps a cone over $[yz]$ in normal coordinates at $b$, so the swept area can is bounded by $C\cdot s^2$ for some constant $C$.
 Since $[bw]$ lifts into $\sigma(D)$, the claim follows.
 
-The norm of the curvature at the moving endpoint changes from $0$ to $B$.
+The norm of the curvature at the moving endpoint changes from $0$ to $K$.
 Since it is locally Lipschitz, we get
-\[B\le C\cdot s^2\cdot B,\]
+\[K\leqslant C\cdot s^2\cdot K,\]
 where $C$ is independent of $s$ and $\varepsilon$.
-Thus $B=0$ for small $s$.
+Thus $K=0$ for small $s$.
 
 So the endpoint stays fixed for any $z\in D$.
 As in the case of $F$, the vanishing of the curvature on $\sigma(D)$ implies that $\sigma$ is horizontal near $b$.
