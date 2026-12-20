@@ -82,7 +82,7 @@ Roll from $q=(p,\tilde p,\iota)$ along a geodesic $\gamma$ starting at $p$;
 denote by $\tilde\gamma$ the corresponding geodesic in $\tilde M$.
 Let $t$ be a nonconjugate time of $\gamma$;
 that is, all vectors $\mathsc j(t)$ span the whole $\T_{\gamma(t)}$;
-here $\mathsc j$ denote a Jacobi field along $\gamma$ with $\mathsc j(0)=0$.
+here $\mathsc j$ denotes a Jacobi field along $\gamma$ with $\mathsc j(0)=0$.
 The metric identity in \ref{thm:ambrose+} gives a local isometry $f_t$ that maps $\gamma(t)$ to $\tilde \gamma(t)$.
 The differentials of $f_t$ are parallel along $\gamma$ on the intervals between the conjugate moments,
 but the limits of the differentials agree at conjugate points.
@@ -124,6 +124,7 @@ Otherwise $\pi|_\Sigma$ is a covering $\Sigma\to M$, which has to be an isometry
 
 Among all unit-speed geodesics in $\Sigma$ starting at~$q$, choose one, say $\hat \gamma\colon t\z\mapsto F(t\cdot \mathsc u)$, with shortest lifetime, say~$R$.
 This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
+Let $\gamma=\pi\circ\hat\gamma$; it is a geodesic in $M$.
 
 Our geodesic stops in $\Sigma$, but in $Q$ it has an endpoint, say $\hat b=\hat \gamma(R)$.
 No local horizontal section can pass thru~$\hat b$;
@@ -146,16 +147,16 @@ Thus the following set
 is compact for some small $s>0$.
 
 For each $y\in Y$, the open ball $\oB(y,s)_M$ lifts horizontally to $\Sigma$;
-in particular all radii of $\oB(y,s)_M$ are lifted to $\Sigma$.
+in particular all radii of $\oB(y,s)_M$ can be lifted starting from $\sigma(y)$ to $\Sigma$.
 Note that $b\notin \oB(y,s)_M$, but $\dist_Yb=s$ since $\gamma(R-s)\in Y$.
 If $|b-y|=s$, then our horizontal section extends continuously to $b$ with value $\hat b$.
 By convexity, it lifts the segments from $b$ into $\oB(y,s)_M$ and hence agrees with $\sigma$ there.
 
-Now take $z$ close to $b$ and let $y$ be a nearest point in $Y$ to $z$.
+Now take $z$ close to $b$ and let $y\in Y$ be a nearest point to $z$.
 By compactness, $\sigma$ is horizontal near $y$.
 
 Take a minimizing geodesic in $\Sigma$ from $q$ to $\sigma(y)$.
-Since $y\in Y$ is nearest to $z$, the projection the geodesic continues along $[yz]$ without a break.
+Since $y\in Y$ is nearest to $z$, the projection of the geodesic continues along $[yz]$ without a break.
 
 Go from $b$ to $z$ directly or via $y$.
 Lift both paths horizontally from $\hat b$.
@@ -187,7 +188,8 @@ Indeed, its velocity is given, up to sign, by the integral of the curvature appl
 Each value is carried to the endpoint by the differential of the remaining horizontal transport.
 These differentials are uniformly bounded by smooth dependence on the endpoints of short segments.
 
-The side $[bw]$ sweeps a cone over $[yz]$ in normal coordinates at $b$, so the swept area can is bounded by $C\cdot s^2$ for some constant $C$.
+Note that the swept area is bounded by $C\cdot s^2$ for some constant $C$
+Indeed, the side $[bw]$ sweeps a cone over $[yz]$ in normal coordinates at $b$ and $[wz]\subset [yz]$ sweeps no area.
 Since $[bw]$ lifts into $\sigma(D)$, the claim follows.
 
 The norm of the curvature at the moving endpoint changes from $0$ to $K$.
