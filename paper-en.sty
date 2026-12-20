@@ -117,6 +117,9 @@ isbn=false]{biblatex}
 
 \newcommand*\mathsc[1]{\text{\sc{#1}}}
 
+\newcommand*{\set}[2]%{\left\{\,{#1}\,:\,{#2}\,\right\}}
+{\ifthenelse{\equal{#2}{}}{\left\{\,{#1}\,\right\}}{\left\{\,{#1}\,:\,{#2}\,\right\}}}
+
 
 %\usepackage{chngcntr}
 %\counterwithout{paragraph}{section}

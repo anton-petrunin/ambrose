@@ -2,7 +2,7 @@
 \usepackage{hyperref}
 \usepackage{paper-en}
 
-\def\thetitle{Ambrose problem}
+\def\thetitle{A solution to Ambrose's problem}
 \def\theauthors{}
 
 \hypersetup{colorlinks=true,
@@ -70,7 +70,9 @@ Then there is a unique horizontal section
 $\sigma\colon M\to Q$ such that $\sigma(p)=q$.
 \end{thm}
 
-\parit{Proof of \ref{thm:ambrose+} modulo \ref{prop:horizontal-section}.}
+\section{Proofs}
+
+\parbf{Proof of \ref{thm:ambrose+} modulo \ref{prop:horizontal-section}.}
 Choose the orientations so that $\iota$ preserves orientation.
 Note that local horizontal sections are precisely the maps
 \[x\mapsto(x,f(x),d_xf)\]
@@ -96,10 +98,10 @@ By \ref{prop:horizontal-section} we get a local isometry $M\to\tilde M$ with the
 It is a covering by completeness and hence an isometry.
 \qeds
 
-\section{The first missing point}\label{sec:missing-point}
 
-We start the proof of \ref{prop:horizontal-section}.
 
+
+\parbf{Proof of \ref{prop:horizontal-section}}: \textit{the first missing point.}
 Given $\mathsc v\in\T_pM$, lift the geodesic $t\mapsto\exp_p(t\cdot\mathsc v)$ horizontally from $q$ and denote by $F(\mathsc v)$ its endpoint at time~1; so $\pi\circ F=\exp_p$.
 
 Note that $F$ is horizontal.
@@ -128,15 +130,14 @@ In particular, $R$ is the first conjugate time moment along $\gamma\colon t\maps
 
 It remains to construct a local horizontal section thru $\hat b$.
 
-\section{A short detour}\label{sec:detour}
-
+\parit{A short detour.}
 Set $b=\pi(\hat b)$.
 Lift short geodesics from $b$ horizontally starting at $\hat b$.
 Their endpoints define a section, say $\sigma$, near $b$.
 We have to show that $\sigma$ is horizontal.
 
 Consider the compact set
-\[Y=\{y\in\cB(b,2\cdot s)_M\mid \sigma(y)\in\cB(q,R-s)_\Sigma\}\]
+\[Y=\set{y\in\cB(b,2\cdot s)_M}{\sigma(y)\in\cB(q,R-s)_\Sigma}\]
 for some small $s>0$.
 
 For each $y\in Y$, we can lift all radii of $\oB(y,s)_M$ from $\sigma(y)$ in $\Sigma$.
@@ -158,6 +159,44 @@ Lift both paths horizontally from $\hat b$.
 The curvature vanishes along the lift of $[yz]$ since it continues a radial lift from $q$.
 
 It remains to show that the two lifts have the same endpoint.
+
+\parit{Closing the triangle.}
+Choose a small $\varepsilon>0$ so small that $\sigma$ is horizontal near every $y\in Y$ with $|b-y|\le s+\varepsilon$.
+This is possible by compactness.
+
+Consider the set $D$ swept out by all paths of length at most $s+\varepsilon$ from $b$ to~$Y$.
+Note that $D$ is a compact neighborhood of $b$.
+
+Use fixed local coordinates near $b$ and $\hat b$.
+Let $B$ be the maximum of the norm of the curvature on $\sigma(D)$ and suppose it is attained at $\sigma(z)$.
+
+Take a nearest point $y\in Y$ to $z$.
+Since $|b-y|\le s+\varepsilon$, we can use the detour constructed above.
+Note that for any $w\in[yz]$ the broken line $bwy$ has length at most $s+\varepsilon$.
+In particular, $[bw]\subset D$.
+
+Slide $w$ from $y$ to $z$ along $[yz]$.
+Lift the broken line $bwz$ horizontally from $\hat b$ and watch its endpoint in the fiber over $z$.
+
+We claim that the endpoint traces a curve of length at most $C\cdot s^2\cdot B$.
+Indeed, its velocity is given, up to sign, by the integral of the curvature applied to the velocity and the variation field of the broken line.
+Each value is carried to the endpoint by the differential of the remaining horizontal transport.
+These differentials are uniformly bounded by smooth dependence on the endpoints of short segments.
+
+The side $[wz]$ sweeps no area.
+The side $[bw]$ sweeps a cone over $[yz]$ in normal coordinates at $b$, so the swept area is at most $C\cdot s^2$.
+Since $[bw]$ lifts into $\sigma(D)$, the claim follows.
+
+The norm of the curvature at the moving endpoint changes from $0$ to $B$.
+Since it is locally Lipschitz, we get
+\[B\le C\cdot s^2\cdot B,\]
+where $C$ is independent of $s$ and $\varepsilon$.
+Thus $B=0$ for small $s$.
+
+So the endpoint stays fixed for any $z\in D$.
+As in the case of $F$, the vanishing of the curvature on $\sigma(D)$ implies that $\sigma$ is horizontal near $b$.
+This contradicts the choice of $\hat b$ and proves \ref{prop:horizontal-section}.
+\qeds
 
 \end{document}
 
