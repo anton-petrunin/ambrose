@@ -149,24 +149,23 @@ is compact for some small $s>0$.
 For each $y\in Y$, the open ball $\oB(y,s)_M$ lifts horizontally to $\Sigma$;
 in particular all radii of $\oB(y,s)_M$ can be lifted starting from $\sigma(y)$ to $\Sigma$.
 Note that $b\notin \oB(y,s)_M$, but $\dist_Yb=s$ since $\gamma(R-s)\in Y$.
-If $|b-y|=s$, then our horizontal section extends continuously to $b$ with value $\hat b$.
+If $|b-y|_M=s$, then our horizontal section extends continuously to $b$ with value $\hat b$.
 By convexity, it lifts the segments from $b$ into $\oB(y,s)_M$ and hence agrees with $\sigma$ there.
 
 Now take $z$ close to $b$ and let $y\in Y$ be a nearest point to $z$.
 By compactness, $\sigma$ is horizontal near $y$.
 
-Take a minimizing geodesic in $\Sigma$ from $q$ to $\sigma(y)$.
-Since $y\in Y$ is nearest to $z$, the projection of the geodesic continues along $[yz]$ without a break.
+Note that $|p-y|_M=R-s$, so $[yz]$ lies on a radial geodesic from $p$.
+Thus lift of $[yz]$ continues a radial lift from $q$.
 
 Go from $b$ to $z$ directly or via $y$.
 Lift both paths horizontally from $\hat b$.
-Since $[yz]$ continues a radial lift from $q$,
-the curvature vanishes along the lift of $[yz]$.
+The curvature vanishes along the lift of $[yz]$ since it is radial.
 
 It remains to show that the two lifts have the same endpoint.
 
 \parit{Closing the triangle.}
-Choose a small $\varepsilon>0$ so that $\sigma$ is horizontal near every $y\in Y$ with $|b-y|\leqslant s+\varepsilon$.
+Choose a small $\varepsilon>0$ so that $\sigma$ is horizontal near every $y\in Y$ with $|b-y|_M\leqslant s+\varepsilon$.
 This is possible by compactness.
 
 Consider the set $D$ swept out by all paths of length at most $s+\varepsilon$ from $b$ to~$Y$.
@@ -176,7 +175,7 @@ Fix local coordinates near $b$ and $\hat b$.
 Let $K$ be the maximum of the norm of the curvature on $\sigma(D)$ and suppose it is attained at $\sigma(z)$.
 
 Take a nearest point $y\in Y$ to $z$.
-Since $|b-y|\leqslant s+\varepsilon$, we can use the detour constructed above.
+Since $|b-y|_M\leqslant s+\varepsilon$, we can use the detour constructed above.
 Note that for any $w\in[yz]$ the broken line $bwy$ has length at most $s+\varepsilon$.
 In particular, $[bw]\subset D$.
 
