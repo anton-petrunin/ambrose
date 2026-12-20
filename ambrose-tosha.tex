@@ -3,7 +3,7 @@
 \usepackage{paper-en}
 
 \def\thetitle{A solution to Ambrose's problem}
-\def\theauthors{}
+\def\theauthors{Alexander Lytchak and Anton Petrunin}
 
 \hypersetup{colorlinks=true,
 citecolor=black,
@@ -24,7 +24,8 @@ pdfauthor={\theauthors}}
 \maketitle
 
 \begin{abstract}
-
+We present a solution of Ambrose' problem about recovering a Riemannian manifold from radial data from a single point.
+The proof is based on rolling one manifold on another.
 \end{abstract}
 
 \section{Introduction}
@@ -40,7 +41,19 @@ Then $\exp_p\mathsc v\mapsto (\exp_{\tilde p}\circ \iota)\mathsc v$ defines an i
 
 \end{thm}
 
+This simple-looking statement was conjectured by Warren Ambrose \cite{ambrose1956};
+he formulated it equivalently comparing parallel translations of curvature tensor in radial directions at $p$ and $\tilde p$.
+The problem was satellited in dimension 2, for analytic metrics, and for generic metrics; see \cite{hebda1994, hebda2010, itoh, ardoy} and the references therein.
+
+We were trying to solve it for several years and advertised it verbally and in print \cite{petrunin2022}, but it was solved by AI (GPT-6.3 Astra).
+Now we see that were close to exactly this proof.
+At any rate, we have tried to write it up with as much care and affection as if would be our own proof.
+
 \section{Rolling manifold}\label{sec:rolling-space}
+
+The following construction was the main missing point in our attempts to prove the conjecture.
+Implicitly it appears already in the work of Warren Ambrose \cite[p.~354]{ambrose1956}.
+For a detailed description of the rolling manifold and its connection, see Erlend Grong \cite[Sections 3.1--3.2]{grong2016}.
 
 Given two complete oriented Riemannian $n$-manifolds $M$ and $\tilde M$, consider their \emph{rolling manifold}, say $\bm{M}$, of all triples
 $\bm{p}=(p,\tilde p, \iota)$, where $p\in M$, $\tilde p\in \tilde M$ and $\iota$ is an orientation-preserving  linear isometry $\T_p\to \T_{\tilde p}$.
@@ -147,7 +160,7 @@ By compactness, $\bm{\sigma}$ is horizontal near $y$.
 Set $\bm{y}=\bm{\sigma}(y)$.
 
 Note that $|\bm{p}-\bm{y}|_{\bm{\Sigma}}=T-s$, so $[yz]$ lies on a radial geodesic from $p$,
-so the lift $[\bm{y}\bm{z}]$ of $[yz]$ continues a radial lift from $\bm{p}$.
+and hence the lift $[\bm{y}\bm{z}]$ of $[yz]$ continues a radial lift from $\bm{p}$.
 
 Go from $q$ to $z$ directly or via $y$.
 Lift both paths horizontally from $\bm{q}$.
@@ -191,5 +204,15 @@ So the endpoint stays fixed for any $z\in D$.
 As in the case of $\bm{f}$, the vanishing of the curvature on $\bm{\sigma}(D)$ implies that $\bm{\sigma}$ is horizontal near $q$.
 This contradicts the choice of $\bm{q}$ and proves \ref{prop:horizontal-section}.
 \qeds
+
+\paragraph{Acknowledgments.}
+The second author thanks OpenAI for free access to its models under the ChatGPT for Academic Researchers program.
+We used AI (GPT-6.3 Astra) at all stages of this work.
+
+{\sloppy
+\def\emph{\textit}
+\printbibliography[heading=bibintoc]
+\fussy
+}
 
 \end{document}
