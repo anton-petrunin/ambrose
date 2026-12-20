@@ -25,7 +25,7 @@ pdfauthor={\theauthors}}
 
 \begin{abstract}
 We present
-a solution to Ambrose's problem of recovering a Riemannian manifold from radial data from a single point.
+a solution to Ambrose's problem of recovering a Riemannian manifold using radial data from a single point.
 The proof is based on rolling one manifold on another.
 \end{abstract}
 
@@ -52,7 +52,7 @@ We have tried to write up the proof with as much care and affection as if it wer
 
 \section{Rolling manifold}\label{sec:rolling-space}
 
-The following construction was the main missing ingredient in our attempts to prove the conjecture.
+The following construction was the main missing ingredient in our attempts to solve the problem.
 It already appears implicitly in the work of Warren Ambrose \cite[p.~354]{ambrose1956}.
 For a detailed description of the rolling manifold and its connection, see Erlend Grong \cite[Sections 3.1--3.2]{grong2016}.
 
@@ -64,8 +64,8 @@ Choose a point $\bm{p}=(p,\tilde p, \iota)\in \bm{M}$.
 Let $\gamma(t)=\exp_p(t\cdot\mathsc v)$ be a geodesic in $(M,g)$ and $\tilde\gamma(t)=\exp_{\tilde p}(t\cdot\iota(\mathsc v))$ be the corresponding geodesic in $(\tilde M,\tilde g)$.
 Denote by $\tau_t$ and $\tilde \tau_t$ the parallel translations along $\gamma$ and $\tilde\gamma$ from $0$ to $t$.
 The curve $\bm{\gamma}$ in $\bm{M}$ defined by $\bm{\gamma}\colon t\mapsto (\gamma(t),\tilde\gamma(t),\tilde \tau_t\circ \iota\circ\tau_t^{-1})$ will be called a \emph{rolling} along $\gamma$.
-Applying this definition successively to the legs of a broken geodesic in $M$, we get a rolling along a broken geodesic in $M$;
-furthermore, rolling can be naturally extended to piecewise smooth curves in $M$.
+This defines rolling along broken geodesics, one leg at a time.
+Furthermore, rolling can be naturally extended to piecewise smooth curves in $M$.
 
 The rolling manifold $\bm{M}$ comes with a natural projection $\pi\colon \bm{M}\to M$, so $\bm{M}$ bundles over $M$ with the oriented orthonormal frame bundle over $\tilde M$ as fiber.
 Let us equip this bundle with an Ehresmann connection by declaring that all rollings are horizontal.
@@ -74,14 +74,15 @@ The theorem will follow from the next proposition.
 \begin{thm}{Key proposition}\label{prop:horizontal-section}
 Let $\pi\colon \bm{M}\to M$ be a smooth fiber bundle
 with an Ehresmann connection over a complete simply connected Riemannian manifold~$M$.
-Assume there is a point $\bm{p}\in \bm{M}$ such that every geodesic starting at $p=\pi(\bm{p})$ admits a horizontal lift starting at $\bm{p}$ and that the curvature of the connection vanishes at every point of every such lift.
+Assume there is a point $\bm{p}\in \bm{M}$ such that every geodesic starting at $p=\pi(\bm{p})$ admits a horizontal lift starting at $\bm{p}$.
+Assume also that the curvature of the connection vanishes along every such lift.
 Then there is a unique horizontal section $\bm{\sigma}\colon M\to \bm{M}$ such that $\bm{\sigma}(p)=\bm{p}$.
 \end{thm}
 
 \section{Proofs}
 
 \parbf{Proof of \ref{thm:ambrose+} modulo \ref{prop:horizontal-section}.}
-Choose the orientations on $M$ and $\tilde M$ that agree with $\iota$.
+Choose orientations on $M$ and $\tilde M$ that agree with $\iota$.
 Note that local horizontal sections are precisely the maps
 \[x\mapsto(x,f(x),d_xf)\]
 for orientation-preserving local isometries $f$.
@@ -93,7 +94,7 @@ here $\mathsc j$ denotes a Jacobi field along $\gamma$ with $\mathsc j(0)=0$.
 The metric identity in \ref{thm:ambrose+} gives a local isometry $f_t$ that maps $\gamma(t)$ to $\tilde \gamma(t)$.
 The differentials $d_{\gamma(t)}f_t$ are parallel along $\gamma$ between conjugate times.
 At each conjugate time the two one-sided limits agree.
-The latter follows since both one-sided limits take $\mathsc j$ and $\mathsc j'$ to the corresponding fields and derivatives along $\tilde\gamma$ and $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
+Indeed, as $\mathsc j$ varies, the vectors $\mathsc j(t)$ and $\mathsc j'(t)$ span $\T_{\gamma(t)}$, plus both limits send these vectors to the corresponding ones along $\tilde \gamma$.
 
 At each nonconjugate time the rolling lies on a local horizontal section.
 By continuity, the curvature vanishes along the entire $\bm{\gamma}$.
@@ -135,7 +136,8 @@ Let $\gamma=\pi\circ\bm{\gamma}$; it is a geodesic in $M$.
 
 Our geodesic stops in $\bm{\Sigma}$, but in $\bm{M}$ it has an endpoint, say $\bm{q}=\bm{\gamma}(T)$.
 No local horizontal section can pass thru~$\bm{q}$;
-otherwise it would agree with $\bm{\Sigma}$ at $\bm{\gamma}(t)$ for $t\approx T$; so it would extend $\bm{\Sigma}$.
+otherwise it would agree with $\bm{\Sigma}$ at $\bm{\gamma}(t)$ for $t\approx T$;
+so $\bm{\gamma}$ would extend past $T$ in $\bm{\Sigma}$.
 We are going to construct a local horizontal section thru $\bm{q}$ and arrive at a contradiction.
 
 \parit{A short detour.}
