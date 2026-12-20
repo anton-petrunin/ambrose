@@ -82,8 +82,13 @@ Let $t$ be a nonconjugate time of $\gamma$;
 that is, all vectors $\mathsc j(t)$ span the whole $\T_{\gamma(t)}$;
 here $\mathsc j$ denote a Jacobi field along $\gamma$ with $\mathsc j(0)=0$.
 The metric identity in \ref{thm:ambrose+} gives a local isometry $f_t$ that maps $\tilde \gamma(t)$ to $\gamma(t)$.
-The differentials $f_t$ are parallel along $\gamma$;
-thus we can extend those to all $t$.
+The differentials $f_t$ are parallel along $\gamma$ between the conjugate moments.
+Note that their limits agree at each conjugate points.
+This follows since both one-sided limits take radial Jacobi fields and their derivatives to the corresponding fields and derivatives along $\tilde\gamma$ and $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
+
+Note that $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
+Therefore we can extend those to all $t$.
+Recall that at any time $t$ the values $J(t)$ of Jacobi fields with $J(0)=0$ and the derivatives $J'(t)$ of those that vanish at $t$ span complementary orthogonal subspaces.
 
 At each nonconjugate time the rolling lies on a local horizontal section.
 Hence the curvature vanishes along the entire rolling by continuity.
@@ -94,6 +99,7 @@ It is a covering by completeness and hence an isometry.
 \section{The first missing point}\label{sec:missing-point}
 
 We start the proof of \ref{prop:horizontal-section}.
+
 Given $\mathsc v\in\T_pM$, lift the geodesic $t\mapsto\exp_p(t\cdot\mathsc v)$ horizontally from $q$ and denote by $F(\mathsc v)$ its endpoint at time~1; so $\pi\circ F=\exp_p$.
 
 Note that $F$ is horizontal.
@@ -104,23 +110,22 @@ Hence it stays zero.
 In particular, near $0$ the map $F$ parametrizes a horizontal section.
 Glue the images of all local horizontal sections wherever they meet; let $X$ be the component of $q$.
 This makes sense since two such sections that meet agree locally.
-Equip $X$ with the metric $\pi^*g$, where $g$ is the metric on $M$.
+Equip $X$ with the metric the pullback metric from $M$ along $\pi$.
 
 If $X$ is complete, then $\pi|_X$ is a covering, hence an isometry, and we are done.
 
 Suppose $X$ is incomplete.
-Among all unit-speed geodesics in $X$ starting at $q$, choose one with shortest lifetime, say $R$.
+Among all unit-speed geodesics in $X$ starting at~$q$, choose one, say $t\mapsto F(t\cdot \mathsc u)$, with shortest lifetime, say~$R$.
 This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
 
-Our geodesic stops in $X$, but in $Q$ it has an endpoint $b=F(R\cdot\theta)$,
-where $\theta$ is the initial velocity of its projection.
-No local horizontal section can pass thru $b$.
-Otherwise, such a section would extend $X$.
+Our geodesic stops in $X$, but in $Q$ it has an endpoint $b=F(R\cdot\mathsc u)$.
+No local horizontal section can pass thru~$b$; otherwise, such a section would extend $X$.
 
 By the Hopf--Rinow argument, closed balls about $q$ in $X$ of radius less than $R$ are compact.
-Hence for every unit vector $\eta\in\T_pM$ with $F(R\cdot\eta)=b$, the curve $t\mapsto F(t\cdot\eta)$ is minimizing in $X$ on $[0,R)$.
+Hence for every unit vector $\mathsc w\in\T_pM$ with $F(R\cdot\mathsc w)=b$, the curve $t\mapsto F(t\cdot\mathsc w)$ is minimizing in $X$ on $[0,R)$.
+In particular, $R$ is the first conjugate time moment along $\gamma\colon t\mapsto \exp_p(t\cdot \mathsc u)$.
 
-We shall construct a local horizontal section thru $b$.
+It remains to construct a local horizontal section thru $b$.
 
 
 \end{document}
