@@ -42,58 +42,48 @@ Then $\exp_p\mathsc v\mapsto (\exp_{\tilde p}\circ \iota)\mathsc v$ defines an i
 
 \section{Rolling manifold}\label{sec:rolling-space}
 
-Given two complete oriented Riemannian $n$-manifolds $M$ and $\tilde M$, consider their \emph{rolling manifold}, say $Q$, of all triples
-$(p,\tilde p, \iota)$, where $p\in M$, $\tilde p\in \tilde M$ and $\iota$ is an orientation-preserving  linear isometry $\T_p\to \T_{\tilde p}$.
+Given two complete oriented Riemannian $n$-manifolds $M$ and $\tilde M$, consider their \emph{rolling manifold}, say $\bm{M}$, of all triples
+$\bm{p}=(p,\tilde p, \iota)$, where $p\in M$, $\tilde p\in \tilde M$ and $\iota$ is an orientation-preserving  linear isometry $\T_p\to \T_{\tilde p}$.
 (If one manifold is a sphere and the other is the plane, then the rolling manifold is exactly the space of positions of a ball on the plane.)
 
-Choose a point $q=(p,\tilde p, \iota)\in Q$.
+Choose a point $\bm{p}=(p,\tilde p, \iota)\in \bm{M}$.
 Let $\gamma(t)=\exp_p(t\cdot\mathsc v)$ be a geodesic in $(M,g)$ and $\tilde\gamma(t)=\exp_{\tilde p}(t\cdot\iota(\mathsc v))$ be the corresponding geodesic in $(\tilde M,\tilde g)$.
 Denote by $\tau_t$ and $\tilde \tau_t$ the parallel translations along $\gamma$ and $\tilde\gamma$ from $0$ to $t$.
-The curve in $Q$ defined by $t\mapsto (\gamma(t),\tilde\gamma(t),\tilde \tau_t\circ \iota\circ\tau_t^{-1})$ will be called a \emph{rolling} along $\gamma$.
+The curve $\bm{\gamma}$ in $\bm{M}$ defined by $\bm{\gamma}\colon t\mapsto (\gamma(t),\tilde\gamma(t),\tilde \tau_t\circ \iota\circ\tau_t^{-1})$ will be called a \emph{rolling} along $\gamma$.
 Applying this definition sequentially for a concatenation of geodesics in $M$, we get a rolling along a broken geodesic in $M$;
 furthermore, rolling can be naturally extended to piecewise smooth curves in $M$.
 
-The rolling manifold $Q$ comes with a natural projection $\pi\colon Q\to M$, so $Q$ bundles over $M$ with the oriented orthonormal frame bundle $\F\tilde M$ over $\tilde M$ as fiber.
+The rolling manifold $\bm{M}$ comes with a natural projection $\pi\colon \bm{M}\to M$, so $\bm{M}$ bundles over $M$ with the oriented orthonormal frame bundle over $\tilde M$ as fiber.
 Let us equip this bundle with an Ehresmann connection by declaring that all rollings are horizontal.
 The theorem will follow from the next proposition.
 
 \begin{thm}{Key proposition}\label{prop:horizontal-section}
-Let $\pi\colon Q\to M$ be a smooth fiber bundle
+Let $\pi\colon \bm{M}\to M$ be a smooth fiber bundle
 with an Ehresmann connection over a complete simply connected
-Riemannian manifold $M$.
-Fix $q\in Q$ and set $p=\pi(q)$.
-Suppose that every geodesic starting at $p$
-admits a horizontal lift starting at $q$
-and that the curvature of the connection vanishes
-at every point of every such lift.
-Then there is a unique horizontal section
-$\sigma\colon M\to Q$ such that $\sigma(p)=q$.
+Riemannian manifold~$M$.
+Assume there is a point $\bm{p}\in \bm{M}$ such that every geodesic starting at $p=\pi(\bm{p})$ admits a horizontal lift starting at $\bm{p}$ and that the curvature of the connection vanishes at every point of every such lift.
+Then there is a unique horizontal section $\bm{\sigma}\colon M\to \bm{M}$ such that $\bm{\sigma}(p)=\bm{p}$.
 \end{thm}
 
 \section{Proofs}
 
 \parbf{Proof of \ref{thm:ambrose+} modulo \ref{prop:horizontal-section}.}
-Choose the orientations so that $\iota$ preserves orientation.
+Choose the orientations on $M$ and $\tilde M$ that agree with $\iota$.
 Note that local horizontal sections are precisely the maps
 \[x\mapsto(x,f(x),d_xf)\]
 for orientation-preserving local isometries $f$.
 
-Roll from $q=(p,\tilde p,\iota)$ along a geodesic $\gamma$ starting at $p$;
-denote by $\tilde\gamma$ the corresponding geodesic in $\tilde M$.
+Let $\bm{\gamma}$ be a rolling from $\bm{p}=(p,\tilde p,\iota)$ along a geodesic $\gamma$ starting at $p$, and  $\tilde\gamma$ is the corresponding geodesic in $\tilde M$.
 Let $t$ be a nonconjugate time of $\gamma$;
 that is, all vectors $\mathsc j(t)$ span the whole $\T_{\gamma(t)}$;
 here $\mathsc j$ denotes a Jacobi field along $\gamma$ with $\mathsc j(0)=0$.
 The metric identity in \ref{thm:ambrose+} gives a local isometry $f_t$ that maps $\gamma(t)$ to $\tilde \gamma(t)$.
 The differentials of $f_t$ are parallel along $\gamma$ on the intervals between the conjugate moments,
 but the limits of the differentials agree at conjugate points.
-This follows since both one-sided limits take $\mathsc j$ and $\mathsc j'$ to the corresponding fields and derivatives along $\tilde\gamma$ and $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
-
-
-
-
+The latter follows since both one-sided limits take $\mathsc j$ and $\mathsc j'$ to the corresponding fields and derivatives along $\tilde\gamma$ and $\mathsc j(t)$ and $\mathsc j'(t)$ span the whole $\T_{\gamma(t)}$ for any $t$.
 
 At each nonconjugate time the rolling lies on a local horizontal section.
-Hence the curvature vanishes along the entire rolling by continuity.
+By continuity, the curvature along the entire $\bm{\gamma}$.
 By \ref{prop:horizontal-section} we get a local isometry $M\to\tilde M$ with the prescribed initial data.
 It is a covering by completeness and hence an isometry.
 \qeds
@@ -102,135 +92,104 @@ It is a covering by completeness and hence an isometry.
 
 
 \parbf{Proof of \ref{prop:horizontal-section}}: \textit{the first missing point.}
-Given $\mathsc v\in\T_pM$, lift the geodesic $t\z\mapsto\exp_p(t\cdot\mathsc v)$ horizontally from $q$ and denote by $F(\mathsc v)$ its endpoint at time~1; so $\pi\circ F=\exp_p$.
+Choose a geodesic $\gamma(t)=\exp_p(t\cdot\mathsc v)$ that starts at $p$;
+let $\bm{\gamma}$ be its horizontally lift starting at $\bm{p}$.
+Set $\bm{f}(\mathsc v)=\bm{\gamma}(1)$, so $\pi\circ \bm{f}=\exp_p$.
 
-Note that $F$ is horizontal.
-Indeed, consider the map $\Phi\colon(s,t)\mapsto F(t\cdot (\mathsc v+s\mathsc w))$.
-Let $\mathsc z$ be the vertical component of $\partial_s\Phi$, so $\partial_s\Phi-\mathsc z$ is horizontal.
+Note that $\bm{f}$ is horizontal.
+Indeed, consider the map
+\[\bm{\varphi}\colon(s,t)\mapsto \bm{f}(t\cdot (\mathsc v+s\mathsc w)).\]
+Let $\bm{\mathsc z}$ be the vertical component of $\partial_s\bm{\varphi}$, so $\partial_s\bm{\varphi}-\bm{\mathsc z}$ is horizontal.
 Note that
-\[0=[\partial_t\Phi,\partial_s\Phi]=[\partial_t\Phi,\partial_s\Phi-\mathsc z]+\partial_t\mathsc z,\]
+\[0=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}]=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}-\bm{\mathsc z}]+\partial_t\bm{\mathsc z},\]
 where the last derivative is taken with respect to the horizontal shift.
-Since curvature vanishes, so does $[\partial_t\Phi,\partial_s\Phi-\mathsc z]$.
-It remains to note that $\mathsc z$ vanishes at $t=0$
+Since curvature vanishes, so does $[\partial_t\bm{\varphi},\partial_s\bm{\varphi}-\bm{\mathsc z}]$.
+It remains to note that $\bm{\mathsc z}$ vanishes at $t=0$
 
-In particular, near $0$ the map $F$ parametrizes a horizontal section.
+
+In particular, $\bm{f}$ defines a horizontal section near $0$.
 Glue the images of all local horizontal sections wherever they meet;
-let $\Sigma$ be the component of $q$.
+let $\bm{\Sigma}$ be the component of $\bm{p}$.
 This makes sense since two such sections that meet agree locally.
-Equip $\Sigma$ with the pullback metric from $M$ along $\pi$.
+Equip $\bm{\Sigma}$ with the pullback metric from $M$ along $\pi$.
 
-We can assume that $\Sigma$ is not complete.
-Otherwise $\pi|_\Sigma$ is a covering $\Sigma\to M$, which has to be an isometry, and we are done.
+We can assume that $\bm{\Sigma}$ is not complete.
+Otherwise $\pi|_{\bm{\Sigma}}$ is a covering $\bm{\Sigma}\to M$, which has to be an isometry, and we are done.
 
-Among all unit-speed geodesics in $\Sigma$ starting at~$q$, choose one, say $\hat \gamma\colon t\z\mapsto F(t\cdot \mathsc u)$, with shortest lifetime, say~$R$.
+Among all unit-speed geodesics in $\bm{\Sigma}$ starting at~$\bm{p}$, choose one, say $\bm{\gamma}\colon t\z\mapsto \bm{f}(t\cdot \mathsc u)$, with shortest lifetime, say~$T$.
 This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
 Let $\gamma=\pi\circ\hat\gamma$; it is a geodesic in $M$.
 
-Our geodesic stops in $\Sigma$, but in $Q$ it has an endpoint, say $\hat b=\hat \gamma(R)$.
-No local horizontal section can pass thru~$\hat b$;
-otherwise it would agree with $\Sigma$ at $\hat \gamma(t)$ for $t\approx R$ and thus would extend $\Sigma$.
-
-%Hence for every unit vector $\mathsc w\in\T_pM$ with $F(R\cdot\mathsc w)=\hat b$, the curve $t\mapsto F(t\cdot\mathsc w)$ is minimizing in $\Sigma$ on $[0,R)$.
-%In particular, $R$ is the first conjugate time moment along $\gamma\colon t\mapsto \exp_p(t\cdot \mathsc u)$.
-
-It remains to construct a local horizontal section thru $\hat b$.
+Our geodesic stops in $\bm{\Sigma}$, but in $\bm{M}$ it has an endpoint, say $\bm{q}=\bm{\gamma}(T)$.
+No local horizontal section can pass thru~$\bm{q}$;
+otherwise it would agree with $\bm{\Sigma}$ at $\bm{\gamma}(t)$ for $t\approx T$; so it would extend $\bm{\Sigma}$.
+We are going to construct a local horizontal section thru $\bm{q}$ and arrive at a contradiction.
 
 \parit{A short detour.}
-Set $b=\pi(\hat b)$.
-Lift short geodesics from $b$ horizontally starting at $\hat b$.
-Their endpoints define a section, say $\sigma$, near $b$.
-We have to show that $\sigma$ is horizontal.
+Set $q=\pi(\bm{q})$.
+Lift short geodesics from $q$ horizontally starting at $\bm{q}$.
+Their endpoints define a section, say $\bm{\sigma}$, near $q$.
+We have to show that $\bm{\sigma}$ is horizontal.
 
-By the Hopf--Rinow argument, for $s>0$ closed balls $\cB(q,R-s)_\Sigma$ in $\Sigma$ are compact.
+By the Hopf--Rinow argument, the closed balls $\cB(\bm{p},T-s)_{\bm{\Sigma}}$ in $\bm{\Sigma}$ are compact for $s>0$.
 Thus the following set
-\[Y=\set{y\in\cB(b,2\cdot s)_M}{\sigma(y)\in\cB(q,R-s)_\Sigma}\]
+\[Y=\set{y\in\cB(q,2\cdot s)_M}{\bm{\sigma}(y)\in\cB(\bm{p},T-s)_{\bm{\Sigma}}}\]
 is compact for some small $s>0$.
 
-For each $y\in Y$, the open ball $\oB(y,s)_M$ lifts horizontally to $\Sigma$;
-in particular all radii of $\oB(y,s)_M$ can be lifted starting from $\sigma(y)$ to $\Sigma$.
-Note that $b\notin \oB(y,s)_M$, but $\dist_Yb=s$ since $\gamma(R-s)\in Y$.
-If $|b-y|_M=s$, then our horizontal section extends continuously to $b$ with value $\hat b$.
-By convexity, it lifts the segments from $b$ into $\oB(y,s)_M$ and hence agrees with $\sigma$ there.
+For each $y\in Y$, the open ball $\oB(y,s)_M$ lifts horizontally to $\bm{\Sigma}$;
+in particular all radii of $\oB(y,s)_M$ can be lifted starting from $\bm{\sigma}(y)$ to $\bm{\Sigma}$.
+Note that $q\notin \oB(y,s)_M$, but $\dist_Yq=s$ since $\gamma(T-s)\in Y$.
+If $|q-y|_M=s$, then our horizontal section extends continuously to $q$ with value $\bm{q}$.
+By convexity, it lifts the segments from $q$ in $\oB(y,s)_M$ and hence agrees with $\bm{\sigma}$ there.
 
-Now take $z$ close to $b$ and let $y\in Y$ be a nearest point to $z$.
-By compactness, $\sigma$ is horizontal near $y$.
+Now take $z$ close to $q$ and let $y\in Y$ be a nearest point to $z$.
+By compactness, $\bm{\sigma}$ is horizontal near $y$.
+Set $\bm{y}=\bm{\sigma}(y)$ and $\bm{z}=\bm{\sigma}(z)$.
 
-Note that $|p-y|_M=R-s$, so $[yz]$ lies on a radial geodesic from $p$.
-Thus lift of $[yz]$ continues a radial lift from $q$.
+Note that $|\bm{p}-\bm{y}|_{\bm{\Sigma}}=T-s$, so $[yz]$ lies on a radial geodesic from $p$,
+and the lift $[\bm{y}\bm{z}]$ of $[yz]$ continues a radial lift from $\bm{p}$.
 
-Go from $b$ to $z$ directly or via $y$.
-Lift both paths horizontally from $\hat b$.
+Go from $q$ to $z$ directly or via $y$.
+Lift both paths horizontally from $\bm{q}$.
 The curvature vanishes along the lift of $[yz]$ since it is radial.
-
 It remains to show that the two lifts have the same endpoint.
 
 \parit{Closing the triangle.}
-Choose a small $\varepsilon>0$ so that $\sigma$ is horizontal near every $y\in Y$ with $|b-y|_M\leqslant s+\varepsilon$.
+Choose a small $\varepsilon>0$ so that $\bm{\sigma}$ is horizontal near every $y\in Y$ with $|q-y|_M\leqslant s+\varepsilon$.
 This is possible by compactness.
 
-Consider the set $D$ swept out by all paths of length at most $s+\varepsilon$ from $b$ to~$Y$.
-Note that $D$ is a compact neighborhood of $b$.
+Consider the set $D$ swept out by all paths of length at most $s+\varepsilon$ from $q$ to~$Y$.
+Note that $D$ is a compact neighborhood of $q$.
 
-Fix local coordinates near $b$ and $\hat b$.
-Let $K$ be the maximum of the norm of the curvature on $\sigma(D)$ and suppose it is attained at $\sigma(z)$.
+Fix local coordinates near $q\in M$ and $\bm{q}\in\bm{M}$.
+Let $K$ be the maximum of the norm of the curvature on $\bm{\sigma}(D)$ and suppose it is attained at $\bm{z}=\bm{\sigma}(z)$.
 
 Take a nearest point $y\in Y$ to $z$.
-Since $|b-y|_M\leqslant s+\varepsilon$, we can use the detour constructed above.
-Note that for any $w\in[yz]$ the broken line $bwy$ has length at most $s+\varepsilon$.
-In particular, $[bw]\subset D$.
+Since $|q-y|_M\leqslant s+\varepsilon$, we can use the detour constructed above.
+Note that for any $w\in[yz]$ the broken line $qwy$ has length at most $s+\varepsilon$.
+In particular, $[qw]\subset D$.
 
 Slide $w$ from $y$ to $z$ along $[yz]$.
-Lift the broken line $bwz$ horizontally from $\hat b$ and watch its endpoint in the fiber over $z$.
+Lift the broken line $qwz$ horizontally from $\bm{q}$ and watch its endpoint in the fiber over $z$.
 
 We claim that the endpoint traces a curve of length at most $C\cdot s^2\cdot K$.
 Indeed, its velocity is given, up to sign, by the integral of the curvature applied to the velocity and the variation field of the broken line.
 Each value is carried to the endpoint by the differential of the remaining horizontal transport.
 These differentials are uniformly bounded by smooth dependence on the endpoints of short segments.
 
-Note that the swept area is bounded by $C\cdot s^2$ for some constant $C$
-Indeed, the side $[bw]$ sweeps a cone over $[yz]$ in normal coordinates at $b$ and $[wz]\subset [yz]$ sweeps no area.
-Since $[bw]$ lifts into $\sigma(D)$, the claim follows.
+The swept area is bounded by $C\cdot s^2$ for some constant $C$.
+Indeed, the side $[qw]$ sweeps a cone over $[yz]$ in normal coordinates at $q$ and $[wz]\subset [yz]$ sweeps no area.
+Since $[qw]$ lifts into $\bm{\sigma}(D)$, the claim follows.
 
 The norm of the curvature at the moving endpoint changes from $0$ to $K$.
 Since it is locally Lipschitz, we get
 \[K\leqslant C\cdot s^2\cdot K,\]
-where $C$ is independent of $s$ and $\varepsilon$.
-Thus $K=0$ for small $s$.
+where $C$ is a new constant that independent of $s$ and $\varepsilon$.
+Thus $K=0$ for small~$s$.
 
 So the endpoint stays fixed for any $z\in D$.
-As in the case of $F$, the vanishing of the curvature on $\sigma(D)$ implies that $\sigma$ is horizontal near $b$.
-This contradicts the choice of $\hat b$ and proves \ref{prop:horizontal-section}.
+As in the case of $\bm{f}$, the vanishing of the curvature on $\bm{\sigma}(D)$ implies that $\bm{\sigma}$ is horizontal near $q$.
+This contradicts the choice of $\bm{q}$ and proves \ref{prop:horizontal-section}.
 \qeds
 
 \end{document}
-
-\section{Totally geodesic submanifolds}\label{sec:planes}
-
-Think of a point $(p,\tilde p,\iota)$ of the rolling space as the graph of $\iota$ in $\T_{(p,\tilde p)}(M\times\tilde M)$.
-Rolling amounts to parallel translation of this plane along a curve tangent to the moving plane.
-
-\begin{thm}{Theorem}\label{thm:planes}
-Let $N$ be a complete Riemannian manifold with curvature tensor $R$ and let $V\subset\T_pN$ be a linear subspace.
-Along each geodesic $\gamma$ starting at $p$ with $\dot\gamma(0)\in V$, denote by $V_t$ the parallel translate of $V$ to $\gamma(t)$.
-Suppose that
-\[R(V_t,V_t)V_t\subset V_t\]
-for all such $\gamma$ and all $t$.
-Then there is a complete connected totally geodesic immersed submanifold with tangent space $V$ at $p$ and image $\exp_p V$.
-\end{thm}
-
-In \href{https://doi.org/10.1090/S0002-9904-1960-10391-6}{Robert Hermann's theorem} one also has to check geodesics with one break.
-The new velocity must lie in the translated plane.
-
-\parit{Proof of \ref{thm:ambrose+} modulo \ref{thm:planes}.}
-Take $N=M\times\tilde M$ and let $V$ be the graph of $\iota$.
-By the metric identity in \ref{thm:ambrose+}, each regular patch of $\exp_{(p,\tilde p)}V$ is the graph of a local isometry, hence totally geodesic.
-Along each radial geodesic the singular times are isolated.
-Between them the tangent planes are parallel and curvature invariant.
-
-At a singular time $t$, both limiting planes contain the values $J(t)$ of all Jacobi fields with $J(0)=0$ and $J'(0)\in V$, as well as the derivatives $J'(t)$ of those that vanish at $t$.
-These two spaces are orthogonal by the Wronskian identity and their dimensions add up to $n$.
-Thus the planes agree and \ref{thm:planes} applies.
-
-On the resulting submanifold, both projections halve the induced metric at $(p,\tilde p)$ and hence everywhere by parallel translation.
-By completeness both are coverings and, by simple connectivity of the factors, the submanifold is the graph of an isometry.
-\qeds
