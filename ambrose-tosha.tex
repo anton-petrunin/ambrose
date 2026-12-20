@@ -76,7 +76,7 @@ Let $\pi\colon \bm{M}\to M$ be a smooth fiber bundle
 with an Ehresmann connection over a complete simply connected Riemannian manifold~$M$.
 Assume there is a point $\bm{p}\in \bm{M}$ such that every geodesic starting at $p=\pi(\bm{p})$ admits a horizontal lift starting at $\bm{p}$.
 Assume also that the curvature of the connection vanishes along every such lift.
-Then there is a unique horizontal section thru $\bm{\sigma}(p)=\bm{p}$.
+Then there is a unique horizontal section thru $\bm{p}$.
 \end{thm}
 
 \section{Proofs}
@@ -151,15 +151,16 @@ Thus the following set
 \[Y=\set{y\in\cB(q,2\cdot s)_M}{\bm{\sigma}(y)\in\cB(\bm{p},T-s)_{\bm{\Sigma}}}\]
 is compact for some small $s>0$.
 
-\begin{figure}[h!]
+\begin{figure}[b!]
 \centering
 \includegraphics{mppics/pic-10}
 \end{figure}
 
 
-For each $y\in Y$, the open ball $\oB(y,s)_M$ lifts horizontally to $\bm{\Sigma}$;
+For each $y\in Y$, the ball $\oB(y,s)_M$ lifts horizontally to $\bm{\Sigma}$;
 in particular all radii of $\oB(y,s)_M$ can be lifted starting from $\bm{\sigma}(y)$ to $\bm{\Sigma}$.
-Since $\gamma(T-s)\in Y$, we have $\dist_Yq=s$, but $q\z\notin \oB(y,s)_M$.
+Note that $q\notin \oB(y,s)_M$; otherwise its lift would contain $\bm{q}$.
+Since $\gamma(T-s)\in Y$, we get $\dist_Yq=s$.
 If $|q-y|_M=s$, then our horizontal section extends continuously to $q$ with value $\bm{q}$.
 By convexity, it lifts the segments from $q$ in $\oB(y,s)_M$ and hence agrees with $\bm{\sigma}$ there.
 
@@ -167,12 +168,12 @@ Now take $z$ close to $q$ and let $y\in Y$ be a nearest point to $z$.
 By compactness, $\bm{\sigma}$ is horizontal near $y$.
 Set $\bm{y}=\bm{\sigma}(y)$.
 
-Note that $|\bm{p}-\bm{y}|_{\bm{\Sigma}}=T-s$, so $[yz]$ lies on a radial geodesic from $p$,
-and hence the lift $[\bm{y}\bm{z}]$ of $[yz]$ continues a radial lift from $\bm{p}$.
+Note that $|\bm{p}-\bm{y}|_{\bm{\Sigma}}=T-s$, so geodesic $[yz]_M$ lies on a radial geodesic from $p$,
+and hence the lift $[\bm{y}\bm{z}]_{\bm{\Sigma}}$ of $[yz]_M$ continues a radial lift from $\bm{p}$.
 
 Go from $q$ to $z$ directly or via $y$.
 Lift both paths horizontally from $\bm{q}$.
-The curvature vanishes along the lift of $[yz]$ since it is radial.
+The curvature vanishes along the lift of $[yz]_M$ since it is radial.
 It remains to show that the two lifts have the same endpoint.
 
 \parit{Closing the triangle.}
@@ -187,10 +188,10 @@ Let $K$ be the maximum of the norm of the curvature on $\bm{\sigma}(D)$ and supp
 
 Take a nearest point $y\in Y$ to $z$.
 Since $|q-y|_M\leqslant s+\varepsilon$, we can use the detour constructed above.
-Note that for any $w\in[yz]$ the broken line $qwy$ has length at most $s+\varepsilon$.
-In particular, $[qw]\subset D$.
+Note that for any $w\in[yz]_M$ the broken line $qwy$ has length at most $s+\varepsilon$.
+In particular, $[qw]_M\subset D$.
 
-Slide $w$ from $y$ to $z$ along $[yz]$.
+Slide $w$ from $y$ to $z$ along $[yz]_M$.
 Lift the broken line $qwz$ horizontally from $\bm{q}$ and watch its endpoint in the fiber over $z$.
 
 We claim that the endpoint traces a curve of length at most $C\cdot s^2\cdot K$.
@@ -199,8 +200,8 @@ Each value is carried to the endpoint by the differential of the remaining horiz
 These differentials are uniformly bounded by smooth dependence on the endpoints of short segments.
 
 The swept area is bounded by $C\cdot s^2$ for some constant $C$.
-Indeed, the side $[qw]$ sweeps a cone over $[yz]$ in normal coordinates at $q$ and $[wz]\subset [yz]$ sweeps no area.
-Since $[qw]$ lifts into $\bm{\sigma}(D)$, the claim follows.
+Indeed, the side $[qw]_M$ sweeps a cone over $[yz]_M$ in normal coordinates at $q$ and $[wz]_M\subset [yz]_M$ sweeps no area.
+Since $[qw]_M$ lifts into $\bm{\sigma}(D)$, the claim follows.
 
 The norm of the curvature at the moving endpoint changes from $0$ to $K$.
 Since it is locally Lipschitz, we get

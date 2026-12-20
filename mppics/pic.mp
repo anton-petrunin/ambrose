@@ -25,14 +25,15 @@ path p[];
 u:=1cm;
 
 z.p=origin;
-z.q=(10,0)*u;
+z.q=(11,0)*u;
 z.u=.95*z.q;
 z.v=z.u rotated 5;
 z.vv=z.u rotated 7;
 z.w=z.v yscaled -1;
 z.ww=z.vv yscaled -1;
 z.y=z.u rotated 2;
-z.z=1.07*z.y;
+z.z=1.08*z.y;
+z.W=1.05*z.y;
 
 
 p1=z.ww..z.w..z.u..z.v..z.vv;
@@ -40,17 +41,24 @@ p2=z.v{(z.q-z.v) zscaled (0,-1)}..{(z.q-z.w) zscaled (0,-1)}z.w;
 p3=p2--subpath (1,3) of p1--cycle;
 
 hatchfill p3  withcolor (30, 1mm, -.5bp);
+
+for i = 0 upto 10:
+draw (i/10)[z.y,z.z]--z.q penhair;
+endfor
+
 draw p1;
 draw p2;
 draw z.p--z.z pensemibold;
 
 
-dOt z.p,z.q, z.y, z.z ;
+
+dOt z.p,z.q, z.y, z.z;
 
 label.lft (btex $p$ etex,  z.p);
-label.lrt (btex $q$ etex,  z.q);
+label.bot (btex $q$ etex,  z.q);
 label.urt (btex $y$ etex,  z.y);
-label.urt (btex $z$ etex,  z.z);
+label.top (btex $z$ etex,  z.z);
+%label.top (btex $w$ etex,  z.W);
 whitelabel.lft (btex $Y$ etex,  z.u);
 
 endfig;
