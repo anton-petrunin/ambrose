@@ -108,25 +108,56 @@ In these coordinates the vertical component of the variation starts at zero and 
 Hence it stays zero.
 
 In particular, near $0$ the map $F$ parametrizes a horizontal section.
-Glue the images of all local horizontal sections wherever they meet; let $\Sigma$ be the component of $q$.
+Glue the images of all local horizontal sections wherever they meet;
+let $\Sigma$ be the component of $q$.
 This makes sense since two such sections that meet agree locally.
-Equip $\Sigma$ with the metric the pullback metric from $M$ along $\pi$.
+Equip $\Sigma$ with the pullback metric from $M$ along $\pi$.
 
 We can assume that $\Sigma$ is not complete.
-Otherwise $\pi|_\Sigma$ is a covering, hence an isometry, and we are done.
+Otherwise $\pi|_\Sigma$ is a covering $\Sigma\to M$, which has to be an isometry, and we are done.
 
-Among all unit-speed geodesics in $\Sigma$ starting at~$q$, choose one, say $t\mapsto F(t\cdot \mathsc u)$, with shortest lifetime, say~$R$.
+Among all unit-speed geodesics in $\Sigma$ starting at~$q$, choose one, say $t\z\mapsto F(t\cdot \mathsc u)$, with shortest lifetime, say~$R$.
 This is possible by compactness of the unit sphere and lower semicontinuity of the lifetime.
 
-Our geodesic stops in $\Sigma$, but in $Q$ it has an endpoint $b=F(R\cdot\mathsc u)$.
-No local horizontal section can pass thru~$b$; otherwise, such a section would extend $\Sigma$.
+Our geodesic stops in $\Sigma$, but in $Q$ it has an endpoint $\hat b=F(R\cdot\mathsc u)$.
+No local horizontal section can pass thru~$\hat b$; otherwise, such a section would extend $\Sigma$.
 
 By the Hopf--Rinow argument, closed balls about $q$ in $\Sigma$ of radius less than $R$ are compact.
-Hence for every unit vector $\mathsc w\in\T_pM$ with $F(R\cdot\mathsc w)=b$, the curve $t\mapsto F(t\cdot\mathsc w)$ is minimizing in $\Sigma$ on $[0,R)$.
+Hence for every unit vector $\mathsc w\in\T_pM$ with $F(R\cdot\mathsc w)=\hat b$, the curve $t\mapsto F(t\cdot\mathsc w)$ is minimizing in $\Sigma$ on $[0,R)$.
 In particular, $R$ is the first conjugate time moment along $\gamma\colon t\mapsto \exp_p(t\cdot \mathsc u)$.
 
-It remains to construct a local horizontal section thru $b$.
+It remains to construct a local horizontal section thru $\hat b$.
 
+\section{A short detour}\label{sec:detour}
+
+Set $b=\pi(\hat b)$.
+Lift short geodesics from $b$ horizontally starting at $\hat b$.
+Their endpoints define a section, say $\sigma$, near $b$.
+We have to show that $\sigma$ is horizontal.
+
+Consider the compact set
+\[Y=\{y\in\cB(b,2\cdot s)_M\mid \sigma(y)\in\cB(q,R-s)_\Sigma\}\]
+for some small $s>0$.
+
+For each $y\in Y$, we can lift all radii of $\oB(y,s)_M$ from $\sigma(y)$ in $\Sigma$.
+Note that $b\notin \oB(y,s)_M$ since the lift of $[yb]$ ends at $\hat b\notin\Sigma$.
+Since $\gamma(R-s)\in Y$, we get $\dist(b,Y)=s$.
+If $|b-y|=s$, then our horizontal section extends continuously to $b$ with value $\hat b$.
+By convexity, it lifts the segments from $b$ into $\oB(y,s)_M$ and hence agrees with $\sigma$ there.
+
+Now take $z$ close to $b$ and let $y$ be a nearest point in $Y$ to $z$.
+By compactness, $\sigma$ is horizontal near $y$.
+
+Take a shortest path in $\Sigma$ from $q$ to $\sigma(y)$.
+Its projection continues along $[yz]$ without a break.
+Otherwise we could move $y$ slightly, shortening both the projected path and $[yz]$.
+Since $\sigma$ is horizontal near $y$, the moved point would still lie in $Y$, a contradiction.
+
+Go from $b$ to $z$ directly or via $y$.
+Lift both paths horizontally from $\hat b$.
+The curvature vanishes along the lift of $[yz]$ since it continues a radial lift from $q$.
+
+It remains to show that the two lifts have the same endpoint.
 
 \end{document}
 
