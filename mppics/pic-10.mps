@@ -1,8 +1,8 @@
 %!PS-Adobe-3.0 EPSF-3.0
-%%BoundingBox: -9 -37 323 37 
-%%HiResBoundingBox: -8.0125 -36.35085 322.25793 36.35085 
+%%BoundingBox: -3 -37 323 37 
+%%HiResBoundingBox: -2.50626 -36.35085 322.25793 36.35085 
 %%Creator: MetaPost 2.02
-%%CreationDate: 2026.12.20:1837
+%%CreationDate: 2026.12.20:1843
 %%Pages: 1
 %%DocumentResources: procset mpost-minimal
 %%+ font KNJFED-CMMI10
@@ -301,45 +301,13 @@ cleartomark
  /cmmi10 /KNJFED-CMMI10 def
 %%EndSetup
 %%Page: 1 1
-gsave newpath 295.09398 25.81796 moveto
+ 0.8 setgray
+newpath 295.09398 25.81796 moveto
 276.37328 13.69641 276.37328 -13.69641 295.09398 -25.81796 curveto
 295.09398 -25.81796 lineto
 295.84447 -17.23245 296.21945 -8.61826 296.21945 0 curveto
 296.21945 8.61826 295.84447 17.23245 295.09398 25.81796 curveto
- closepath clip
- 0 0 0 setrgbcolor 0 0.5 dtransform truncate idtransform setlinewidth pop
- [] 0 setdash 0 setlinecap 1 setlinejoin 10 setmiterlimit
-newpath 271.18402 8.7857 moveto
-296.49268 23.39763 lineto stroke
-newpath 272.58147 6.36525 moveto
-297.89012 20.97717 lineto stroke
-newpath 273.9789 3.94481 moveto
-299.28755 18.55673 lineto stroke
-newpath 275.37634 1.52435 moveto
-300.685 16.13628 lineto stroke
-newpath 276.77379 -0.89609 moveto
-302.08244 13.71584 lineto stroke
-newpath 278.17123 -3.31654 moveto
-303.47989 11.29538 lineto stroke
-newpath 279.56866 -5.73698 moveto
-304.87732 8.87494 lineto stroke
-newpath 280.96611 -8.15744 moveto
-306.27477 6.45448 lineto stroke
-newpath 282.36356 -10.57788 moveto
-307.67221 4.03404 lineto stroke
-newpath 283.761 -12.99832 moveto
-309.06966 1.6136 lineto stroke
-newpath 285.15843 -15.41878 moveto
-310.46709 -0.80685 lineto stroke
-newpath 286.55588 -17.83922 moveto
-311.86453 -3.2273 lineto stroke
-newpath 287.95332 -20.25967 moveto
-313.26198 -5.64775 lineto stroke
-newpath 289.35077 -22.68011 moveto
-314.65942 -8.06819 lineto stroke
-newpath 290.7482 -25.10057 moveto
-316.05685 -10.48865 lineto stroke
-grestore
+ closepath fill
  0 0 0 setrgbcolor 0 0.3 dtransform truncate idtransform setlinewidth pop
  [] 0 setdash 0 setlinecap 1 setlinejoin 10 setmiterlimit
 newpath 296.03865 10.33713 moveto
@@ -455,7 +423,7 @@ newpath 320.97229 11.16412 moveto
 320.05383 9.91412 320.37175 10.04584 320.60616 10.28026 curveto
 320.84058 10.51466 320.97229 10.83258 320.97229 11.16412 curveto closepath fill
  0 0 0 setrgbcolor
--8.0125 -1.17616 moveto
+-2.50626 -7.2895 moveto
 (p) cmmi10 9.96265 fshow
 309.40851 -7.2895 moveto
 (q) cmmi10 9.96265 fshow
@@ -463,137 +431,7 @@ newpath 320.97229 11.16412 moveto
 (y) cmmi10 9.96265 fshow
 317.18663 14.16412 moveto
 (z) cmmi10 9.96265 fshow
- 1 1 1 setrgbcolor
-286.72165 -2.9039 moveto
-(Y) cmmi10 9.96265 fshow
-286.7192 -2.85448 moveto
-(Y) cmmi10 9.96265 fshow
-286.71194 -2.80588 moveto
-(Y) cmmi10 9.96265 fshow
-286.70003 -2.75848 moveto
-(Y) cmmi10 9.96265 fshow
-286.68356 -2.71255 moveto
-(Y) cmmi10 9.96265 fshow
-286.66273 -2.66844 moveto
-(Y) cmmi10 9.96265 fshow
-286.63763 -2.6265 moveto
-(Y) cmmi10 9.96265 fshow
-286.60841 -2.58702 moveto
-(Y) cmmi10 9.96265 fshow
-286.5752 -2.55035 moveto
-(Y) cmmi10 9.96265 fshow
-286.53853 -2.51714 moveto
-(Y) cmmi10 9.96265 fshow
-286.49904 -2.48792 moveto
-(Y) cmmi10 9.96265 fshow
-286.45709 -2.46281 moveto
-(Y) cmmi10 9.96265 fshow
-286.41298 -2.44196 moveto
-(Y) cmmi10 9.96265 fshow
-286.36707 -2.42552 moveto
-(Y) cmmi10 9.96265 fshow
-286.31964 -2.41359 moveto
-(Y) cmmi10 9.96265 fshow
-286.27107 -2.40634 moveto
-(Y) cmmi10 9.96265 fshow
-286.22165 -2.4039 moveto
-(Y) cmmi10 9.96265 fshow
-286.17223 -2.40636 moveto
-(Y) cmmi10 9.96265 fshow
-286.12363 -2.4136 moveto
-(Y) cmmi10 9.96265 fshow
-286.07623 -2.42552 moveto
-(Y) cmmi10 9.96265 fshow
-286.0303 -2.44199 moveto
-(Y) cmmi10 9.96265 fshow
-285.98619 -2.46281 moveto
-(Y) cmmi10 9.96265 fshow
-285.94424 -2.48792 moveto
-(Y) cmmi10 9.96265 fshow
-285.90477 -2.51714 moveto
-(Y) cmmi10 9.96265 fshow
-285.8681 -2.55035 moveto
-(Y) cmmi10 9.96265 fshow
-285.83488 -2.58702 moveto
-(Y) cmmi10 9.96265 fshow
-285.80566 -2.62651 moveto
-(Y) cmmi10 9.96265 fshow
-285.78056 -2.66846 moveto
-(Y) cmmi10 9.96265 fshow
-285.7597 -2.71257 moveto
-(Y) cmmi10 9.96265 fshow
-285.74327 -2.75848 moveto
-(Y) cmmi10 9.96265 fshow
-285.73134 -2.80591 moveto
-(Y) cmmi10 9.96265 fshow
-285.72409 -2.85448 moveto
-(Y) cmmi10 9.96265 fshow
-285.72165 -2.9039 moveto
-(Y) cmmi10 9.96265 fshow
-285.7241 -2.95332 moveto
-(Y) cmmi10 9.96265 fshow
-285.73135 -3.00192 moveto
-(Y) cmmi10 9.96265 fshow
-285.74327 -3.04932 moveto
-(Y) cmmi10 9.96265 fshow
-285.75974 -3.09525 moveto
-(Y) cmmi10 9.96265 fshow
-285.78056 -3.13936 moveto
-(Y) cmmi10 9.96265 fshow
-285.80566 -3.1813 moveto
-(Y) cmmi10 9.96265 fshow
-285.83488 -3.22078 moveto
-(Y) cmmi10 9.96265 fshow
-285.8681 -3.25745 moveto
-(Y) cmmi10 9.96265 fshow
-285.90477 -3.29066 moveto
-(Y) cmmi10 9.96265 fshow
-285.94426 -3.31989 moveto
-(Y) cmmi10 9.96265 fshow
-285.9862 -3.34499 moveto
-(Y) cmmi10 9.96265 fshow
-286.03032 -3.36584 moveto
-(Y) cmmi10 9.96265 fshow
-286.07623 -3.38228 moveto
-(Y) cmmi10 9.96265 fshow
-286.12366 -3.39421 moveto
-(Y) cmmi10 9.96265 fshow
-286.17223 -3.40146 moveto
-(Y) cmmi10 9.96265 fshow
-286.22165 -3.4039 moveto
-(Y) cmmi10 9.96265 fshow
-286.27107 -3.40144 moveto
-(Y) cmmi10 9.96265 fshow
-286.31967 -3.3942 moveto
-(Y) cmmi10 9.96265 fshow
-286.36707 -3.38228 moveto
-(Y) cmmi10 9.96265 fshow
-286.413 -3.36581 moveto
-(Y) cmmi10 9.96265 fshow
-286.4571 -3.34499 moveto
-(Y) cmmi10 9.96265 fshow
-286.49905 -3.31989 moveto
-(Y) cmmi10 9.96265 fshow
-286.53853 -3.29066 moveto
-(Y) cmmi10 9.96265 fshow
-286.5752 -3.25745 moveto
-(Y) cmmi10 9.96265 fshow
-286.60841 -3.22078 moveto
-(Y) cmmi10 9.96265 fshow
-286.63763 -3.18129 moveto
-(Y) cmmi10 9.96265 fshow
-286.66273 -3.13934 moveto
-(Y) cmmi10 9.96265 fshow
-286.6836 -3.09523 moveto
-(Y) cmmi10 9.96265 fshow
-286.70003 -3.04932 moveto
-(Y) cmmi10 9.96265 fshow
-286.71196 -3.00189 moveto
-(Y) cmmi10 9.96265 fshow
-286.71921 -2.95332 moveto
-(Y) cmmi10 9.96265 fshow
- 0 0 0 setrgbcolor
-286.22165 -2.9039 moveto
+285.22165 -3.4039 moveto
 (Y) cmmi10 9.96265 fshow
 showpage
 %%EOF

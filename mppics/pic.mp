@@ -40,7 +40,8 @@ p1=z.ww..z.w..z.u..z.v..z.vv;
 p2=z.v{(z.q-z.v) zscaled (0,-1)}..{(z.q-z.w) zscaled (0,-1)}z.w;
 p3=p2--subpath (1,3) of p1--cycle;
 
-hatchfill p3  withcolor (30, 1mm, -.5bp);
+%hatchfill p3  withcolor (30, 1mm, -.5bp);
+fill p3  withcolor .8;
 
 for i = 0 upto 10:
 draw (i/10)[z.y,z.z]--z.q penhair;
@@ -54,12 +55,12 @@ draw z.p--z.z pensemibold;
 
 dOt z.p,z.q, z.y, z.z;
 
-label.lft (btex $p$ etex,  z.p);
+label.bot (btex $p$ etex,  z.p);
 label.bot (btex $q$ etex,  z.q);
 label.urt (btex $y$ etex,  z.y);
 label.top (btex $z$ etex,  z.z);
 %label.top (btex $w$ etex,  z.W);
-whitelabel.lft (btex $Y$ etex,  z.u);
+label.lft (btex $Y$ etex,  z.u);
 
 endfig;
 
