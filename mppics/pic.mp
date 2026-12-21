@@ -49,8 +49,8 @@ endfor
 
 draw p1;
 draw p2;
-draw z.p--z.z pensemibold;
-
+draw z.p--z.z;
+draw z.p--z.q;
 
 
 dOt z.p,z.q, z.y, z.z;
@@ -60,7 +60,8 @@ label.bot (btex $q$ etex,  z.q);
 label.urt (btex $y$ etex,  z.y);
 label.top (btex $z$ etex,  z.z);
 %label.top (btex $w$ etex,  z.W);
-label.lft (btex $Y$ etex,  z.u);
+label.lft (btex $Y$ etex,  z.u rotated -1 +(1,0));
+label.bot (btex $\gamma$ etex,  .5[z.p,z.q]);
 
 endfig;
 

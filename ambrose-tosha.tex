@@ -83,7 +83,7 @@ Then there is a unique horizontal section thru $\bm{p}$.
 
 \parbf{Proof of \ref{thm:ambrose+} modulo \ref{prop:horizontal-section}.}
 Choose orientations on $M$ and $\tilde M$ that agree with~$\iota$.
-Note that local horizontal sections are precisely the maps
+Note that local horizontal sections in their rolling manifold $\bm{M}$ are precisely the maps
 \[x\mapsto(x,f(x),d_xf)\]
 for orientation-preserving local isometries $f$.
 
@@ -105,14 +105,16 @@ It is a covering by completeness and hence an isometry.
 
 
 
-\parbf{Proof of \ref{prop:horizontal-section}}: \textit{the first missing point.}
+\parbf{Proof of \ref{prop:horizontal-section}.} \textit{The first missing point.}
 Choose a geodesic $\gamma(t)=\exp_p(t\cdot\mathsc v)$ that starts at $p$;
 let $\bm{\gamma}$ be its horizontal lift starting at $\bm{p}$.
 Set $\bm{\exp}_{\bm{p}}(\mathsc v)=\bm{\gamma}(1)$, so $\pi\circ \bm{\exp}_{\bm{p}}=\exp_p$.
 
-Note that $\bm{\exp}_{\bm{p}}$ is horizontal.
+Note that $\bm{\exp}_{\bm{p}}$ is horizontal;
+the argument is similar to the usual proof of the Gauss lemma.
 Indeed, consider the map
 \[\bm{\varphi}\colon(s,t)\mapsto \bm{\exp}_{\bm{p}}(t\cdot (\mathsc v+s\mathsc w)).\]
+By assumptions $\partial_t\bm{\varphi}$ is horizonal.
 Let $\mathsc{\bfseries z}$ be the vertical component of $\partial_s\bm{\varphi}$, so $\partial_s\bm{\varphi}-\mathsc{\bfseries z}$ is horizontal.
 Note that
 \[0=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}]=[\partial_t\bm{\varphi},\partial_s\bm{\varphi}-\mathsc{\bfseries z}]+\partial_t\mathsc{\bfseries z},\]
@@ -158,10 +160,10 @@ is compact for some small $s>0$.
 
 
 For each $y\in Y$, the ball $\oB(y,s)_M$ lifts horizontally to $\bm{\Sigma}$;
-in particular all radii of $\oB(y,s)_M$ can be lifted starting from $\bm{\sigma}(y)$ to $\bm{\Sigma}$.
+in particular, each radius of $\oB(y,s)_M$ can be lifted starting from $\bm{\sigma}(y)$ to $\bm{\Sigma}$.
 Note that $q\notin \oB(y,s)_M$; otherwise its lift would contain $\bm{q}$.
 Since $\gamma(T-s)\in Y$, we get $\dist_Yq=s$.
-If $|q-y|_M=s$, then our horizontal section extends continuously to $q$ with value $\bm{q}$.
+If $|q-y|_M=s$, then our horizontal section extends continuously to $q$ with value~$\bm{q}$.
 By convexity, it lifts the segments from $q$ in $\oB(y,s)_M$ and hence agrees with $\bm{\sigma}$ there.
 
 Now take $z$ close to $q$ and let $y\in Y$ be a nearest point to $z$.
@@ -204,9 +206,9 @@ Indeed, the side $[qw]_M$ sweeps a cone over $[yz]_M$ in normal coordinates at $
 Since $[qw]_M$ lifts into $\bm{\sigma}(D)$, the claim follows.
 
 The norm of the curvature at the moving endpoint changes from $0$ to $K$.
-Since it is locally Lipschitz, we get
-\[K\leqslant C\cdot s^2\cdot K,\]
-where $C$ is a new constant that is independent of $s$ and $\varepsilon$.
+Thus
+\[K\leqslant C\cdot L\cdot  s^2\cdot K,\]
+where $L$ is a Lipschitz constant for the norm of the curvature near $\bm{q}$.
 Thus $K=0$ for small~$s$.
 
 So the endpoint stays fixed for any $z\in D$.
